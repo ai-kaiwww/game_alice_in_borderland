@@ -1,3 +1,4 @@
+import { $t } from '../core/lang.js';
 import { mulberry, smooth, clamp } from '../core/util.js';
 /**
  * Quy hoạch Kasumi. x: tây → đông, z: bắc → nam (biển ở phía nam).
@@ -14,9 +15,9 @@ export const railZ = (x) => -164 + 9 * Math.sin(x / 140);
 /** Ô đặc biệt "cột,hàng" → công năng. */
 export const SPECIAL = { '3,2': 'hill', '2,5': 'park', '1,2': 'danchi', '7,6': 'factory', '7,1': 'stadium', '4,7': 'hotel', '5,5': 'tower', '5,2': 'park', '1,6': 'school', '8,4': 'lot' };
 export const blockKind = (i, j) => { const k = SPECIAL[i + ',' + j]; if (k) return k; if (i === 0 || i === 9 || j === 0) return 'edge'; const d = Math.hypot(((COLS[i][0] + COLS[i][1]) / 2 - 20) / 1.1, (ROWS[j][0] + ROWS[j][1]) / 2); return d < 135 ? 'core' : d < 270 ? 'mid' : 'old'; };
-export const DISTRICT = { hill: 'Đồi Mây', park: 'Vườn Gió', danchi: 'Chung cư Mộc Lan', factory: 'Xưởng đèn Hải Đăng', stadium: 'Sân vận động Bắc', hotel: 'Khách sạn Vịnh', tower: 'Tháp Mặt Trời', school: 'Trường Sương Mai', lot: 'Bãi xe Đông', edge: 'Rìa sương', core: 'Trung tâm Kasumi', mid: 'Phố Chuông Gió', old: 'Xóm Hẻm', canal: 'Kênh Lục Bình', sea: 'Vịnh Kasumi', shore: 'Đường Bờ Vịnh', road: '' };
+export const DISTRICT = { hill: $t('Đồi Mây'), park: $t('Vườn Gió'), danchi: $t('Chung cư Mộc Lan'), factory: $t('Xưởng đèn Hải Đăng'), stadium: $t('Sân vận động Bắc'), hotel: $t('Khách sạn Vịnh'), tower: $t('Tháp Mặt Trời'), school: $t('Trường Sương Mai'), lot: $t('Bãi xe Đông'), edge: $t('Rìa sương'), core: $t('Trung tâm Kasumi'), mid: $t('Phố Chuông Gió'), old: $t('Xóm Hẻm'), canal: $t('Kênh Lục Bình'), sea: $t('Vịnh Kasumi'), shore: $t('Đường Bờ Vịnh'), road: '' };
 const find = (R, v) => R.findIndex(([a, b]) => v >= a && v <= b);
-export function placeAt(x, z) { if (z > SHORE) return DISTRICT.sea; if (z > ROWS[7][1]) return DISTRICT.shore; if (x > CANAL[0] - 6 && x < CANAL[1] + 6) return DISTRICT.canal; if (Math.hypot(x - 20, z) < 46) return 'Ngã tư Sương Mai'; const i = find(COLS, x), j = find(ROWS, z); if (i < 0 || j < 0) { const vi = VX.findIndex(([c, w]) => Math.abs(x - c) <= w / 2), hi = HZ.findIndex(([c, w]) => Math.abs(z - c) <= w / 2); return vi === 4 ? 'Đại lộ Sương Mai' : hi === 4 ? 'Đại lộ Bình Minh' : hi >= 0 ? `Phố ngang ${hi + 1}` : `Phố dọc ${vi + 1}`; } return DISTRICT[blockKind(i, j)]; }
+export function placeAt(x, z) { if (z > SHORE) return DISTRICT.sea; if (z > ROWS[7][1]) return DISTRICT.shore; if (x > CANAL[0] - 6 && x < CANAL[1] + 6) return DISTRICT.canal; if (Math.hypot(x - 20, z) < 46) return $t('Ngã tư Sương Mai'); const i = find(COLS, x), j = find(ROWS, z); if (i < 0 || j < 0) { const vi = VX.findIndex(([c, w]) => Math.abs(x - c) <= w / 2), hi = HZ.findIndex(([c, w]) => Math.abs(z - c) <= w / 2); return vi === 4 ? $t('Đại lộ Sương Mai') : hi === 4 ? $t('Đại lộ Bình Minh') : hi >= 0 ? $t`Phố ngang ${hi + 1}` : $t`Phố dọc ${vi + 1}`; } return DISTRICT[blockKind(i, j)]; }
 
 // Bảng tra đường theo nửa mét để hỏi thật nhanh
 const RN = HALF * 4 + 4, road = (R) => { const a = new Uint8Array(RN); for (const [c, w] of R) for (let k = Math.max(0, Math.round((c - w / 2 + HALF) * 2)); k < Math.min(RN, (c + w / 2 + HALF) * 2); k++) a[k] = 1; return a; };

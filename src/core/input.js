@@ -1,4 +1,5 @@
 /** Bàn phím + chuột + tay cầm + cảm ứng, quy về "hành động" chung. */
+import { $t } from './lang.js';
 const MAP = { KeyW: 'fwd', ArrowUp: 'fwd', KeyS: 'back', ArrowDown: 'back', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', ShiftLeft: 'sprint', ShiftRight: 'sprint', Space: 'jump', KeyC: 'down', KeyE: 'use', KeyF: 'lamp', KeyQ: 'shove', KeyM: 'map', Tab: 'map', KeyJ: 'book', KeyI: 'book', KeyR: 'rest', Escape: 'pause', KeyP: 'pause', Digit1: 'w1', Digit2: 'w2', Digit3: 'w3', Digit4: 'w4', Enter: 'ok' };
 const PAD = { 0: 'jump', 1: 'down', 2: 'use', 3: 'lamp', 5: 'shove', 7: 'sprint', 8: 'map', 9: 'pause', 10: 'sprint', 12: 'w1', 13: 'w2', 14: 'w3', 15: 'w4' };
 export class Input {
@@ -24,7 +25,7 @@ export class Input {
 
   /** Nút ảo cho điện thoại. */
   enableTouch(root) {
-    this.touch = true; const d = document.createElement('div'); d.id = 'touch'; d.innerHTML = `<div id="joy"><i></i></div><div id="tb">${[['use', 'E'], ['jump', '▲'], ['shove', '✋'], ['sprint', '»'], ['lamp', '☼'], ['down', '▼']].map(([a, t]) => `<b data-a="${a}">${t}</b>`).join('')}</div><b id="tm" data-a="map">BẢN ĐỒ</b><b id="tp" data-a="pause">II</b>`; root.append(d);
+    this.touch = true; const d = document.createElement('div'); d.id = 'touch'; d.innerHTML = `<div id="joy"><i></i></div><div id="tb">${[['use', 'E'], ['jump', '▲'], ['shove', '✋'], ['sprint', '»'], ['lamp', '☼'], ['down', '▼']].map(([a, t]) => `<b data-a="${a}">${t}</b>`).join('')}</div><b id="tm" data-a="map">${$t('BẢN ĐỒ')}</b><b id="tp" data-a="pause">II</b>`; root.append(d);
     const joy = d.querySelector('#joy'), nub = joy.firstChild; let jid = null, look = null; const J = (t) => { const r = joy.getBoundingClientRect(), R = r.width / 2; let x = (t.clientX - r.left - R) / R, y = (t.clientY - r.top - R) / R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } this.stick = [x, y]; nub.style.transform = `translate(${x * 42}px,${y * 42}px)`; };
     joy.addEventListener('touchstart', (e) => { e.preventDefault(); jid = e.changedTouches[0].identifier; J(e.changedTouches[0]); }); const mv = (e) => { for (const t of e.changedTouches) { if (t.identifier === jid) J(t); else if (look && t.identifier === look.id) { this.mx += (t.clientX - look.x) * 2.4; this.my += (t.clientY - look.y) * 2.4; look.x = t.clientX; look.y = t.clientY; this.lastLook = performance.now(); } } }; addEventListener('touchmove', mv, { passive: true });
     addEventListener('touchend', (e) => { for (const t of e.changedTouches) { if (t.identifier === jid) { jid = null; this.stick = [0, 0]; nub.style.transform = ''; } if (look && t.identifier === look.id) look = null; } }); this.el.addEventListener('touchstart', (e) => { const t = e.changedTouches[0]; look = { id: t.identifier, x: t.clientX, y: t.clientY }; }, { passive: true });

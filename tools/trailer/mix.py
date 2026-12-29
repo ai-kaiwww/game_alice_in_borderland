@@ -17,6 +17,7 @@ BASE = -31.0
 LOUD = {'a1': -21, 'a2': -21, 'a3': -29, 'a4': -26, 'b2': -26, 'b3': -26, 'b4': -25, 'b5': -26, 'b6': -26, 'c9': -25,
         'd2': -25, 'e1': -28, 'e2': -27, 'e3': -21, 'e4': -20, 'e5': -26, 'f1': -23, 'f2': -23, 'f3': -24, 'f4': -23, 'f5': -21,
         'f6': -18, 'f7': -21, 'f8': -18, 'f9': -26, 'g1': -22, 'g2': -24, 'g3': -27, 'z1': -33}
+if os.path.exists(f'{W}/loud.json'): LOUD = json.load(open(f'{W}/loud.json'))  # bộ cảnh khác thì tự khai báo
 
 # ---- nhạc: nối các đoạn, giao nhau 12 ms, tổng công suất không đổi
 raw = wavfile.read(MUSIC)[1]; raw = raw.astype(np.float64) / (32768 if raw.dtype == np.int16 else 1)

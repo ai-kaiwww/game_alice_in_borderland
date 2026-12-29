@@ -10,7 +10,8 @@ Một đêm, vòng sáng gọi là **Vành** hiện trên trời và cả thành
 
 - Thành phố Kasumi đi lại tự do, ngày và đêm, có người sống sót biết nhớ, biết nghi, biết nói dối.
 - Vòng sinh tồn: Hạn, máu, đói, khát, sức, đèn bão, túi đồ, lưu game.
-- Một trò chơi được trọn vẹn: **♠A «Dưới Đèn»**, khoảng 3 phút. 52 trò còn lại mới có thiết kế trong [docs/GAMES.md](docs/GAMES.md), xem thứ tự làm ở [docs/PLAN.md](docs/PLAN.md).
+- Hai thứ tiếng: Việt và Anh. Game chọn theo trình duyệt; đổi ở menu, trong Cài đặt, hoặc mở link kèm `?lang=en` / `?lang=vi`.
+- Ba trò chơi được trọn vẹn: **♠A «Dưới Đèn»** (khoảng 3 phút), **♣A «Chung Dây»** (tối đa 130 giây) và **♥A «Ai Là Thật»** (khoảng 2 phút). 50 trò còn lại mới có thiết kế trong [docs/GAMES.md](docs/GAMES.md), xem thứ tự làm ở [docs/PLAN.md](docs/PLAN.md).
 
 ## Chạy thử
 
@@ -32,7 +33,7 @@ Cần trình duyệt có WebGL2. Lần đầu mở, game tự đo máy để ch�
 | Space | Nhảy, leo |
 | E | Lục đồ, nói chuyện, vào trò |
 | F | Đèn bão |
-| Q | Xô người cạnh mình (trong trò) |
+| Q | Xô người cạnh mình; trong «Chung Dây» là chỉ sai, trong «Ai Là Thật» là tắt đèn (bấm hai lần) |
 | R | Nghỉ |
 | 1–4 | Dùng đồ ăn, nước, thuốc, xăng |
 | M / J / Esc | Bản đồ / sổ tay / menu |
@@ -47,12 +48,14 @@ Chơi được bằng tay cầm và màn hình cảm ứng. Máy quay mặc đ�
 | `src/world` | Bản đồ, nhà, đường, cây, cỏ, va chạm |
 | `src/entities`, `src/ai` | Người, đi đứng, tính cách, trí nhớ, tin đồn |
 | `src/game` | Sinh tồn, nhặt đồ, khung trò chơi; mỗi trò là một file trong `src/game/trials` |
-| `src/core`, `src/ui` | Điều khiển, âm thanh sinh bằng mã, giao diện |
+| `src/core`, `src/ui` | Điều khiển, âm thanh sinh bằng mã, giao diện; `lang.js`, `en.js` là bản tiếng Anh |
 | `tools/bake` | Nung đồ vật, cây lá, bề mặt, người ra `public/` |
 | `tools/trailer` | Dựng trailer từng khung bằng đồng hồ ảo |
 | `tools/cu` | Bộ script của dự án trước, giữ để tham khảo. Các file `e*.py`, `f*.py`, `proc.mjs` có ghi đè file, phải tự ghi rõ thư mục đích mới chạy |
 
 Thêm một trò: viết một lớp kế thừa `Trial` (`setup`, `begin`, `tick`, `clear`, `bot`) rồi thêm vào danh sách trong `src/game/game.js`.
+
+Chữ hiện lên màn hình: viết tiếng Việt trong `$t('…')` hoặc `` $t`… ${biến}` ``, rồi thêm bản Anh vào `src/core/en.js`.
 
 ## Kiểm tra
 
@@ -62,7 +65,8 @@ Mở Chrome ẩn trước (`node tools/cu/tools/browser.mjs`, cổng 9333) và c
 |---|---|
 | `node tools/err.mjs` | Lỗi trên bảng điều khiển |
 | `node tools/reach.mjs [phần] [tổng số phần]` | Món đồ nào cũng tới lấy được |
-| `node tools/bot.mjs win\|lose [số ván]` | Bot tự chơi hết trò, cả thắng lẫn thua |
+| `node tools/bot.mjs win\|lose [số ván] [bàn]` | Bot tự chơi hết trò, cả thắng lẫn thua. Bàn 0 là «Dưới Đèn», 1 là «Chung Dây», 2 là «Ai Là Thật» |
+| `python3 tools/dich.py` | Câu nào chưa có bản Anh, thiếu biến, hoặc quên bọc `$t` |
 | `node tools/pace.mjs [url] [mức]` | Nhịp khung hình; chạy một mình, máy rảnh |
 | `node tools/passes.mjs [mức]` · `node tools/gpu.mjs [mức]` | Phần nào của khung hình nặng |
 | `node tools/snap.mjs <thư mục> <mức> [cảnh]` | Chụp nhiều góc |
@@ -86,6 +90,8 @@ Mở Chrome ẩn trước (`node tools/cu/tools/browser.mjs`, cổng 9333) và c
 **Thân người, da, quần áo, giày:** tài nguyên CC0 của [MakeHuman / MPFB2](https://static.makehumancommunity.org), nắn lại thành khuôn mặt riêng bằng `tools/bake/human`. Không chép mã nguồn GPL của MPFB.
 
 **Chuyển động** (`public/models/motion.bin`): đi, chạy, đứng, cúi nhặt lấy từ kho ghi chuyển động người thật của Đại học Carnegie Mellon, được dùng tự do, kể cả thương mại; không bán lại riêng dữ liệu. Bản BVH do Bruce Hahne (cgspeed) chuyển, tải từ [una-dinosauria/cmu-mocap](https://github.com/una-dinosauria/cmu-mocap). Lời ghi nguồn theo yêu cầu: *The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.* Bơi, leo, nhảy và ăn uống tự dựng bằng mã trong `tools/bake/motion` và `src/entities/motion.js`.
+
+**Giọng đọc trong video** (không nằm trong game): tiếng Việt là giọng có sẵn của [VieNeu-TTS v3 Turbo](https://huggingface.co/pnnbao-ump) với bộ mã hoá MOSS-Audio-Tokenizer-Nano; tiếng Anh là giọng có sẵn của [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). Tất cả theo Apache 2.0. Không nhái giọng người thật. Nhạc video phần 3 và hai bản tiếng Anh do `tools/trailer/nhac.py` sinh ra, không dùng mẫu thu nào.
 
 **Chữ:** Saira Condensed, Be Vietnam Pro (SIL OFL). **Thư viện:** three.js, Vite (MIT).
 

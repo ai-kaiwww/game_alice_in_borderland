@@ -33,7 +33,7 @@ Tra ngày 28/12/2026. Phần lớn nguồn là blog và hỏi đáp của ngư�
 
 | Lá | Luật tham khảo (tóm tắt) | Tin cậy | Trò của mình | Địa điểm | Nguồn |
 |---|---|---|---|---|---|
-| A | Không có | 🆕 | **Chung Dây**: hai người buộc nhau bằng sợi dây 6 m, qua sàn thủng | Nhà để tàu | tự nghĩ |
+| A | Không có | 🆕 | **Chung Dây** (đã chơi được): hai người buộc nhau bằng sợi dây 6 m, băng qua mười hàng phao nổi. Mỗi hàng ba phao, chỉ một phao đỡ được mình, và chỉ người kia thấy phao đó. Được quyền nói dối. Rơi ba lần thì cả cặp thua, chạm bờ trước được thêm một ngày | Kênh Lục Bình | tự nghĩ |
 | 2 | Đọc số trên tường bằng ánh diêm để hoàn thành bingo | ⚠️ một nguồn | **Que Diêm**: mỗi người 5 que, một người soi một người nhớ | Kho diêm | [6] |
 | 3 | Bản truyện: rút quẻ, trả lời câu đố, sai thì tên bay. Bản phim: chọn cửa sống hay chết theo giờ | ✅ hai bản khác nhau | **Cửa Thứ Ba**: ba cửa, mỗi người chỉ nghe được một gợi ý | Toà nhà văn phòng | [2][3][4][5][7][10] |
 | 4 | Đường hầm dài, qua thử thách để đến đích, đích là chiếc xe buýt lúc đầu | ✅ | **Chuyến Xe Cuối**: cả nhóm đi tìm bến cuối trong hầm đang ngập, biển báo chỉ đường tự mâu thuẫn, ai đọc kỹ vé sẽ hiểu | Hầm Nam | [1][3][4][5][7] |
@@ -69,12 +69,12 @@ Tra ngày 28/12/2026. Phần lớn nguồn là blog và hỏi đáp của ngư�
 
 | Lá | Luật tham khảo (tóm tắt) | Tin cậy | Trò của mình | Địa điểm | Nguồn |
 |---|---|---|---|---|---|
-| A | Không có | 🆕 | **Lời Hứa**: hai người cùng hứa một điều, giữ lời thì cùng qua | Nhà nguyện nhỏ | tự nghĩ |
+| A | Không có | 🆕 | **Ai Là Thật** (đã chơi được): bạn đồng hành đứng lẫn trong bốn bản sao, mỗi bản sao sai một điểm: không chớp mắt, không có hơi thở, vòng tay đếm lên, ngược như trong gương, hoặc nhớ quá rõ. Mỗi hồi chuông tắt đèn một người, tắt nhầm người thật là thua | Quảng trường Tháp Mặt Trời | tự nghĩ |
 | 2 | Tàu có toa chứa khí độc, bình dưỡng khí có hạn, đi tới toa đầu | ✅ | **Toa Số Mấy**: người soát vé ảo cho gợi ý, nhưng mỗi người nghe một câu khác nhau | Ga Sương Mai | [2][4][5][6][10] |
 | 3 | Không có | 🆕 | **Ghế Trống**: luôn thiếu một ghế, được quyền mặc cả trước khi đèn tắt | Rạp hát | tự nghĩ |
 | 4 | Ngồi thang lau kính, đoán câu trả lời của số đông, đúng thì lên, sai thì xuống | ✅ số tầng lệch nhau | **Số Đông**: câu hỏi lấy từ chính những người đang chơi và việc họ đã làm | Toà nhà Gương | [2][3][4][5][6] |
 | 5 | Một bản tóm tắt nhắc tên, chưa kiểm được | 📛 | **Thư Nặc Danh**: nhận thư tố cáo, một nửa là thật | Bưu cục cũ | [8], luật tự nghĩ |
-| 6 | Không có | 🆕 | **Trong Gương**: nói một câu thật và một câu dối về người đứng cạnh | Tiệm áo cưới | tự nghĩ |
+| 6 | Không có | 🆕 | **Lời Hứa**: hai người cùng hứa một điều, giữ lời thì cùng qua | Nhà nguyện nhỏ | tự nghĩ |
 | 7 | Một sói ba cừu, chạm mắt là đổi vai, hết giờ chỉ sói sống. Bản truyện 10 phút, bản phim 15 phút | ✅ | **Đom Đóm**: đốm sáng nhảy sang người mình nhìn, cuối giờ ai giữ đốm sáng thì sống. Cây cối che mắt, kính phản chiếu cũng tính | Nhà kính Thuỷ Tinh | [1][3][4][5][7] |
 | 8 | Không có | 🆕 | **Phiên Xử**: mỗi vòng xử một người theo bằng chứng trong trò trước | Toà án nhỏ | tự nghĩ |
 | 9 | (Phần Retry) Sáu chặng, mỗi chặng cần thẻ do người khác tặng mới vào được hầm trú | ✅ | **Sáu Căn Hầm**: thẻ chỉ có giá trị khi đem cho | Công viên ngầm | [4][5][11] |

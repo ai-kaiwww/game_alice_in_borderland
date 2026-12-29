@@ -32,5 +32,8 @@ Tính cách, độ tin từng người, trí nhớ sự kiện, tin đồn có n
 Quay trọn bộ: `tools/trailer/all.sh`, chạy tách khỏi phiên, cảnh hỏng tự quay lại. Thư mục làm việc để ở `~/Library/Caches/vang-trailer`, không để trong `/tmp` vì khởi động lại máy là mất.
 Chia theo tập, chỉ quay những gì đã chơi được.
 - **Tập 1** (khoảng 93 giây): Kasumi ngày và đêm, sinh tồn, nhân vật, trọn trò «Dưới Đèn».
+- **Video dọc TikTok** (khoảng 80 giây, kể chuyện theo lời An): phần 1 là «Dưới Đèn» (`tt1.js`, `plan_tt1.mjs`), phần 2 là «Chung Dây» (`tt2.js`, `plan_tt2.mjs`), phần 3 là «Ai Là Thật» (`tt3.js`, `plan_tt3.mjs`, 94 giây, có lồng tiếng). Chạy `plan_tt*.mjs`, rồi `all.sh`, rồi `tiktok.sh` để ra bản 30 hình/giây, nhẹ, đều nhịp cho TikTok.
+- **Video có lồng tiếng:** kịch bản ở `loi_tt3.json` (Việt), `loi_en1.json`, `loi_en2.json` (bản Anh của phần 1, 2). Thứ tự: thu giọng (`giong.py` hoặc `giong_en.py`) → `loi.py` (tốc độ, canh phụ đề) → `plan_tt3.mjs` hoặc `plan_en.mjs` → `nhac.py` (nhạc tự soạn khớp nhịp cắt cảnh) → `render.mjs` → `mix_loi.py` → `tiktok.sh`. Phụ đề luôn chạy theo tiếng, vì nhiều người xem tắt tiếng.
+- **Phần 4** nối từ cú lật cuối phần 3: vòng tay của An cũng đang đếm lên.
 - **Các tập sau** (30–45 giây): mỗi đợt trò mới một tập, bắt đầu với ♠5, ♣4, ♦4, ♥7.
 - **Khi đủ bộ bài:** một trailer lớn.

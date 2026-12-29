@@ -1,3 +1,4 @@
+import { $t } from '../core/lang.js';
 import * as THREE from 'three';
 import { mulberry } from '../core/util.js';
 import { ITEMS, DAY } from './vitals.js';
@@ -18,7 +19,7 @@ export class Loot {
     for (const v of inst.sets.get('vending').items) { const a = Math.atan2(v.m[8], v.m[10]), s = Math.sin(a), q = Math.cos(a), at = (x, z) => [v.x + q * x + s * z, v.z - s * x + q * z], [cx, cz] = at(-0.10, 0.345), [bx, bz] = at(-0.10 - 0.10, 0.345), [sx, sz] = at(-0.34, 1.02), y = v.y + 0.282; _e.set(0, a, -Math.PI / 2, 'YXZ'); put('water', cx, y, cz, 'máy', { m: new THREE.Matrix4().compose(_p.set(bx, y, bz), _q.setFromEuler(_e), _s.set(1, 1, 1)), kind: 'khay', spot: [sx, sz, a + Math.PI], fy: v.y }); }
   }
   /** Vật gần tay nhất để nhặt. */
-  near(p) { let b = null, bd = 1.75; for (const q of this.list) { if (!q.it.on) continue; const dx = q.x - p.x, dz = q.z - p.z; if (Math.abs(dx) > 1.8 || Math.abs(dz) > 1.8 || q.y < p.y - 0.6 || q.y > p.y + 2.1) continue; const d = Math.hypot(dx, dz); if (d < bd) { bd = d; b = q; } } return b && { item: b, label: b.src === 'máy' ? 'Lấy chai nước trong máy' : 'Nhặt ' + ITEMS[b.k].name.toLowerCase() }; }
+  near(p) { let b = null, bd = 1.75; for (const q of this.list) { if (!q.it.on) continue; const dx = q.x - p.x, dz = q.z - p.z; if (Math.abs(dx) > 1.8 || Math.abs(dz) > 1.8 || q.y < p.y - 0.6 || q.y > p.y + 2.1) continue; const d = Math.hypot(dx, dz); if (d < bd) { bd = d; b = q; } } return b && { item: b, label: b.src === 'máy' ? $t('Lấy chai nước trong máy') : $t('Nhặt ') + ITEMS[b.k].name.toLowerCase() }; }
   /** Lúc tay vừa nắm được món đồ. */
   take(t) { const g = this.g, q = t.item, day = g.day + g.sky.hour / 24; if (!q.it.on) return; q.it.on = false; q.back = day + 2.5 + Math.random() * (q.src === 'máy' ? 3 : 2); g.vit.bag[q.k]++; g.sound('pick'); g.ui.toast(`+1 ${ITEMS[q.k].name.toLowerCase()}`); g.stats.loot = (g.stats.loot || 0) + 1; return q; }
   tick(day) { for (const q of this.list) if (!q.it.on && q.back && day > q.back) q.it.on = true; }

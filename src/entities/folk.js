@@ -1,13 +1,14 @@
+import { $t, ten } from '../core/lang.js';
 import * as THREE from 'three';
 import { Person, CAST, stranger } from './person.js';
 import { Mind, traitOf } from '../ai/mind.js';
 import { VX, HZ, isRoad, isCanal, HALF, terrainY } from '../world/layout.js';
 import { clamp, damp, mulberry, turnTo, push2 } from '../core/util.js';
 export const HERO = {
-  moc: { name: 'Mộc', at: [-262, 52], trait: { warm: 0.85, honest: 0.9, sharp: 0.35, brave: 0.8, greed: 0.15 }, job: 'thợ làm vườn' }, sau: { name: 'Dì Sáu', at: [-150, -262], trait: { warm: 0.78, honest: 0.62, sharp: 0.85, brave: 0.4, greed: 0.3 }, job: 'bán quán ăn ga' },
-  tue: { name: 'Tuệ', at: [58, 34], trait: { warm: 0.45, honest: 0.75, sharp: 0.95, brave: 0.5, greed: 0.35 }, job: 'sinh viên bản đồ học' }, khai: { name: 'Khải', at: [80, 300], trait: { warm: 0.3, honest: 0.22, sharp: 0.7, brave: 0.65, greed: 0.8 }, job: 'môi giới nhà đất' },
+  moc: { name: ten('Mộc'), at: [-262, 52], trait: { warm: 0.85, honest: 0.9, sharp: 0.35, brave: 0.8, greed: 0.15 }, job: $t('thợ làm vườn') }, sau: { name: ten('Dì Sáu'), at: [-150, -262], trait: { warm: 0.78, honest: 0.62, sharp: 0.85, brave: 0.4, greed: 0.3 }, job: $t('bán quán ăn ga') },
+  tue: { name: ten('Tuệ'), at: [58, 34], trait: { warm: 0.45, honest: 0.75, sharp: 0.95, brave: 0.5, greed: 0.35 }, job: $t('sinh viên bản đồ học') }, khai: { name: ten('Khải'), at: [80, 300], trait: { warm: 0.3, honest: 0.22, sharp: 0.7, brave: 0.65, greed: 0.8 }, job: $t('môi giới nhà đất') },
 };
-const NAMES = ['Lam', 'Phúc', 'Nhi', 'Bách', 'Yên', 'Sơn', 'Quỳnh', 'Đăng', 'Vy', 'Thắng', 'Hạ', 'Kiên', 'Mây', 'Trí', 'Ngân', 'Dũng', 'Thu', 'Long', 'Chi', 'Hậu'];
+const NAMES = ['Lam', ten('Phúc'), 'Nhi', ten('Bách'), ten('Yên'), ten('Sơn'), ten('Quỳnh'), ten('Đăng'), 'Vy', ten('Thắng'), ten('Hạ'), ten('Kiên'), ten('Mây'), ten('Trí'), ten('Ngân'), ten('Dũng'), 'Thu', 'Long', 'Chi', ten('Hậu')];
 /** Một người sống sót ngoài phố hoặc trong trò: thân thể + bộ não + đi đứng. */
 export class Folk {
   constructor(g, id, name, look, trait, x, z) { this.g = g; this.id = id; this.name = name; this.mind = new Mind(id, name, trait); this.body = new Person(look, (name.length * 0.37 + x * 0.013) % 1 + 0.01); g.scene.add(this.body.root); this.pos = new THREE.Vector3(x, g.col.ground(x, z, 30, 0.2), z); this.vel = new THREE.Vector3(); this.yaw = 0; this.r = 0.32; this.goal = null; this.wait = 1; this.sp = 1.4; this.speed = 0; this.home = [x, z]; this.alive = true; this.stuck = 0; this.follow = false; this.kick = new THREE.Vector3(); this.spin = { a: 0, v: 0 }; this.floor = (a, b) => g.col.ground(a, b, this.pos.y + 0.5, 0.03); this.body.onStep = () => { if (this.near < 16) g.sound('step', this.pos, clamp(0.14 + this.speed * 0.08, 0, 0.6)); }; }

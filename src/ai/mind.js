@@ -1,3 +1,4 @@
+import { $t } from '../core/lang.js';
 import { clamp } from '../core/util.js';
 /**
  * Bộ não chung của mọi người sống sót: tính cách, độ tin từng người, trí nhớ có trọng số,
@@ -6,7 +7,7 @@ import { clamp } from '../core/util.js';
 export const ACT = { // sức nặng đạo đức của từng việc: [đổi độ tin, độ nhớ]
   give: [0.22, 0.7], save: [0.42, 1], share: [0.12, 0.4], keep: [0.16, 0.6], yield: [0.18, 0.65], shove: [-0.26, 0.85], crowd: [-0.15, 0.55], break: [-0.34, 0.95], lie: [-0.38, 1], leave: [-0.12, 0.4], greet: [0.03, 0.1], win: [0.05, 0.3],
 };
-const SAY = { give: 'cho đồ ăn', save: 'cứu người', share: 'chỉ đường thật', keep: 'giữ lời hứa', yield: 'nhường chỗ', shove: 'xô người khác', crowd: 'chen vào làm tắt đèn', break: 'thất hứa', lie: 'nói dối', leave: 'bỏ đi giữa chừng', win: 'qua được một trò', greet: 'chào hỏi' };
+const SAY = { give: $t('cho đồ ăn'), save: $t('cứu người'), share: $t('chỉ đường thật'), keep: $t('giữ lời hứa'), yield: $t('nhường chỗ'), shove: $t('xô người khác'), crowd: $t('chen vào làm tắt đèn'), break: $t('thất hứa'), lie: $t('nói dối'), leave: $t('bỏ đi giữa chừng'), win: $t('qua được một trò'), greet: $t('chào hỏi') };
 export class Mind {
   /** trait: warm, honest, sharp, brave, greed trong khoảng 0..1 */
   constructor(id, name, trait) { this.id = id; this.name = name; this.trait = trait; this.rel = {}; this.mem = []; this.claims = []; this.told = {}; this.promise = null; }
@@ -30,7 +31,7 @@ export class Mind {
   recall(who) { return this.mem.filter((m) => m.who === who).sort((a, b) => b.w * b.conf - a.w * a.conf)[0] || null; }
   /** Hai người đứng gần thì kể cho nhau nghe chuyện nặng ký nhất. */
   gossip(o, r = Math.random) { const c = this.mem.filter((m) => m.who !== o.id && m.who !== this.id && !(this.told[o.id + m.who + m.act] >= (m.n || 1))); if (!c.length) return null; c.sort((a, b) => b.w * b.conf - a.w * a.conf); let m = c[0]; this.told[o.id + m.who + m.act] = m.n || 1; if (this.trait.honest < 0.3 && r() < 0.3) m = { ...m, act: ACT[m.act][0] > 0 ? 'lie' : 'give' }; o.hear({ who: m.who, act: m.act, to: m.to, t: m.t, conf: m.conf * 0.85 }, this.id); return m; }
-  tag() { const T = this.trait; return T.honest < 0.35 ? 'khó đoán' : T.warm > 0.68 ? 'ấm áp' : T.sharp > 0.68 ? 'tỉnh táo' : T.brave > 0.7 ? 'gan dạ' : T.greed > 0.6 ? 'tính toán' : 'dè dặt'; }
+  tag() { const T = this.trait; return T.honest < 0.35 ? $t('khó đoán') : T.warm > 0.68 ? $t('ấm áp') : T.sharp > 0.68 ? $t('tỉnh táo') : T.brave > 0.7 ? $t('gan dạ') : T.greed > 0.6 ? $t('tính toán') : $t('dè dặt'); }
   save() { return { rel: this.rel, mem: this.mem, claims: this.claims, told: this.told }; } load(d) { if (d) Object.assign(this, d); return this; }
 }
 export const actText = (a) => SAY[a] || a;
