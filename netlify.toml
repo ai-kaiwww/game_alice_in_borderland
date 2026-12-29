@@ -1,0 +1,13 @@
+# Netlify phải build bằng Vite rồi phát thư mục dist.
+# Phát thẳng mã nguồn thì trình duyệt không đọc được `import 'three'` và trang sẽ trắng.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

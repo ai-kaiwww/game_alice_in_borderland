@@ -1,0 +1,6 @@
+// node par.mjs 'expr1' 'expr2' ... : mỗi biểu thức chạy trong 1 tab riêng, cô lập, song song tối đa 4
+import puppeteer from 'puppeteer-core';import fs from 'fs';const b=await puppeteer.connect({browserURL:'http://127.0.0.1:9333',defaultViewport:{width:960,height:540}});
+const L=[fs.readFileSync('bot.js','utf8'),fs.readFileSync('auto.js','utf8')];const Q=process.argv.slice(2).map((e,i)=>[i,e]);
+const one=async([i,e])=>{const c=await b.createBrowserContext();const p=await c.newPage();const er=new Set();p.on('pageerror',x=>er.add('PAGEERR '+(x.stack||x.message).slice(0,500)));p.on('console',m=>{if(['error','warn'].includes(m.type()))er.add(m.text().slice(0,300))});
+try{await p.goto('http://127.0.0.1:5173/');await p.waitForFunction("window.app&&(app.last||app.dead)",{timeout:60000,polling:200});await p.evaluate("app.new();app.game.weatherT=9999;0");for(const s of L)await p.evaluate(s);const r=await p.evaluate(e);console.log(`### ${e}\n${typeof r==='string'?r:JSON.stringify(r)}${er.size?'\n!! '+[...er].join('\n!! '):''}`);}catch(x){console.log('### '+e+'\nFAIL '+x.message+[...er].join('\n'))}await c.close();};
+await Promise.all([0,1,2,3].map(async()=>{while(Q.length)await one(Q.shift());}));b.disconnect();

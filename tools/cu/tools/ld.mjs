@@ -1,0 +1,1 @@
+import puppeteer from 'puppeteer-core';const b=await puppeteer.connect({browserURL:'http://127.0.0.1:9333',defaultViewport:null});const c=await b.createBrowserContext(),p=await c.newPage();await p.setViewport({width:1600,height:900});p.goto('http://127.0.0.1:5173/');await new Promise(r=>setTimeout(r,2600));await p.screenshot({path:'../o/load.png'});await c.close();b.disconnect();

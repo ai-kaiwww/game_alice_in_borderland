@@ -1,0 +1,1 @@
+[{w:2500},{shot:'menu1'},{ev:"({tier:app.tier,bench:app.bench,avg:app.avg,scale:app.pipe.scale,calls:app.r.info.render.calls,tris:app.r.info.render.triangles})"},{sel:'#mb button'},{w:2500},{shot:'play1'},{ev:"({st:app.game.state,pos:app.game.player.pos,avg:app.avg,scale:app.pipe.scale})"}]

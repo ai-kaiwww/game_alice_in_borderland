@@ -1,0 +1,1 @@
+import fs from 'fs';const S=[{ev:"localStorage.clear();app.new();0"},{w:300},{ev:fs.readFileSync('bot.js','utf8')},{ev:fs.readFileSync('auto.js','utf8')},...JSON.parse(process.argv[2]).map(e=>({ev:e}))];fs.writeFileSync(process.argv[3],JSON.stringify(S));

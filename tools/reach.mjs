@@ -1,0 +1,10 @@
+// Mỗi món đồ có đường đi bộ hoặc trèo tới từ mặt đường không? Dò ngược từ món đồ ra đường. node tools/reach.mjs [phần] [số phần]
+import { open } from './web.mjs'; const [a, b] = [+(process.argv[2] || 0), +(process.argv[3] || 1)]; const { page, close, report } = await open();
+console.log(await page.evaluate(async (a, b) => {
+  const g = app.game, col = g.col, L = g.loot.list.map((q) => ({ ...q, box: false })).filter((_, i) => i % b === a), { isRoad } = await import('/src/world/layout.js'); app.held = true; const S = 0.3, bad = [], T0 = performance.now(); let cells = 0, max = 0;
+  const free = (x, z, y) => { const p = { x, y, z }; if (col.push(p, 0.3, y + 0.48, y + 1.7) && Math.hypot(p.x - x, p.z - z) > 0.03) return false; return col.ceiling(x, z, y + 0.9, 0.2) > y + 1.72; };
+  for (const q of L) { const seen = new Set(), Q = [], add = (x, z, yTop, yFrom) => { const y = col.ground(x, z, yTop, 0.18, true); if (col.onWater || (yFrom !== undefined && yFrom - y > 2.35)) return; const k = Math.round(x / S) + ',' + Math.round(z / S) + ',' + Math.round(y * 2); if (seen.has(k)) return; seen.add(k); cells++; if (!free(x, z, y)) return; Q.push([x, z, y]); };
+    const R = q.box ? 1.45 : 1.7; for (let i = -6; i <= 6; i++) for (let j = -6; j <= 6; j++) { const x = (Math.round(q.x / S) + i) * S, z = (Math.round(q.z / S) + j) * S; if (Math.hypot(x - q.x, z - q.z) > R) continue; const y = col.ground(x, z, q.y + 0.65, 0.18, true); if (q.box ? Math.abs(q.y - y) > 1.2 : q.y < y - 0.6 || q.y > y + 2.1) continue; add(x, z, q.y + 0.65); }
+    let ok = false; for (let i = 0; i < Q.length && i < 60000; i++) { const [x, z, y] = Q[i]; if (isRoad(x, z) && y < 0.4) { ok = true; max = Math.max(max, i); break; } for (const [dx, dz] of [[S, 0], [-S, 0], [0, S], [0, -S]]) add(x + dx, z + dz, y + 0.5, y); } if (!ok) bad.push(`${q.k} (${q.x.toFixed(1)}, ${q.y.toFixed(1)}, ${q.z.toFixed(1)}) ${q.src || q.name} chỗ đứng ${Q.length}`); }
+  return `phần ${a}: ${L.length} món, không tới được ${bad.length}, ô dò ${cells}, xa nhất ${max}, ${((performance.now() - T0) / 1000).toFixed(0)} giây\n` + bad.slice(0, 14).join('\n');
+}, a, b)); report(); await close();

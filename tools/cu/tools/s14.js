@@ -1,0 +1,1 @@
+[{ev:"app.new();window.G0=app.game;window.P=G0.player;app.input.locked=true;G0.god=true;G0.weatherT=9999;P.enter(G0.myCar);P.vehicle.pos.set(-200,66,870);P.vehicle.flying=true;P.vehicle.yaw=-1.7;P.cy=-1.7;P.cp=.3;P.snap=true;0"},{w:1300},{shot:'l1'}]

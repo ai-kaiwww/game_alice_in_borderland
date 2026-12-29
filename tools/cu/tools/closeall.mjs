@@ -1,0 +1,2 @@
+// đóng mọi trang game còn sót trong Chrome thử nghiệm (cổng 9333)
+import puppeteer from 'puppeteer-core';const b=await puppeteer.connect({browserURL:'http://127.0.0.1:9333',defaultViewport:null});let n=0;for(const p of await b.pages())if(/127\.0\.0\.1:51|netlify/.test(p.url())){await p.close();n++}for(const c of b.browserContexts())if(c!==b.defaultBrowserContext())await c.close().catch(()=>{});console.log('closed',n);b.disconnect();

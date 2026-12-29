@@ -1,0 +1,24 @@
+{
+  "name": "vang-thanh-pho-bon-muoi-la",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "VẮNG: game sinh tồn thế giới mở 3D chạy trên trình duyệt",
+  "scripts": {
+    "dev": "vite",
+    "bake": "node tools/bake/props.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@fontsource/saira-condensed": "^5.2.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "^0.25.0",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}

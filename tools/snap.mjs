@@ -1,0 +1,8 @@
+// Chụp nhiều góc, đúng cách máy người chơi thấy (dồn đủ khung hình): node tools/snap.mjs <thư mục> <mức> [tên,tên]
+import { open } from './web.mjs'; import fs from 'node:fs'; import sharp from 'sharp';
+import { V } from './views.mjs';
+const [, , out, tier = 'high', only] = process.argv; fs.mkdirSync(out, { recursive: true }); const names = only ? only.split(',') : Object.keys(V), jobs = [...names], er = new Set();
+const run = async () => { const { page: p, errs, close } = await open(process.env.URL, { width: 1280, height: 720, deviceScaleFactor: 2 }); await p.evaluate((t) => { document.getElementById('ui').style.display = 'none'; app.dead = true; app.setTier(t); }, tier);
+  while (jobs.length) { const n = jobs.shift(); const i = await p.evaluate((v) => { app.shot(v[0], v[1], v[2], v[3], 40); return app.r.info.render.triangles + ' tam giác, ' + app.r.info.render.calls + ' lệnh'; }, V[n]); await new Promise((r) => setTimeout(r, 60)); await p.screenshot({ path: `${out}/${n}.jpg`, type: 'jpeg', quality: 93 }); console.log(n, i); } for (const e of errs) er.add(e); await close(); };
+await Promise.all([...Array(Math.min(3, names.length))].map(run)); if (er.size) console.log('!!', [...er].join('\n!! '));
+const W = 960, H = 540, C = 2; for (let q = 0; q < names.length; q += 4) { const f = names.slice(q, q + 4), cm = await Promise.all(f.map(async (x, i) => ({ input: await sharp(`${out}/${x}.jpg`).resize(W, H).toBuffer(), left: (i % C) * W, top: Math.floor(i / C) * H }))); await sharp({ create: { width: W * C, height: H * Math.ceil(f.length / C), channels: 3, background: '#000' } }).composite(cm).jpeg({ quality: 88 }).toFile(`${out}/_${q / 4}.jpg`); }

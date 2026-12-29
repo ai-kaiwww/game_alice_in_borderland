@@ -1,0 +1,10 @@
+// Chụp các màn hình chơi thật: menu, HUD, bản đồ, sổ tay, trò chuyện, đêm, phổ biến luật, đang đấu.
+import { open, wait as W } from './web.mjs'; import fs from 'node:fs'; import sharp from 'sharp';
+const out = process.argv[2]; fs.mkdirSync(out, { recursive: true }); const { page: p, ev, report, close } = await open(process.argv[3]);
+const S = []; const snap = async (n) => { const f = `${out}/${n}.jpg`; await p.screenshot({ path: f, type: 'jpeg', quality: 88 }); S.push(f); };
+await W(500); await snap('1menu'); await ev(`app.game.noSave=true;app.game.fresh()`); await W(2200); await snap('2vao'); await ev(`app.game.player.auto={x:24,z:0,r:1,run:true}`); await W(1600); await snap('3chay');
+await ev(`app.game.player.auto=null;app.game.state='read';app.ui.map(app.game)`); await W(300); await snap('4bando'); await ev(`app.game.resume();app.game.state='read';app.ui.book(app.game)`); await W(300); await snap('5sotay');
+await ev(`(()=>{const g=app.game;g.resume();const f=g.town.get('tue');g.player.put(f.pos.x+1.1,f.pos.z+1.3);g.greet(f)})()`); await W(900); await snap('6noi');
+await ev(`(()=>{const g=app.game;g.resume();g.sky.hour=20.5;g.night=1;g.sky.apply(true);g.player.put(34,30,undefined,Math.PI-.3);g.vit.lamp=true})()`); await W(1500); await snap('7dem'); await ev(`(()=>{const g=app.game,d=g.trials.desks[0];g.player.put(d.x+.8,d.z+.8);g.trials.enter(d)})()`); await W(1200); await snap('8luat'); await ev(`app.ui.onKey&&(()=>{const f=app.ui.onKey;app.ui.onKey=null;f()})()`); await W(6000); await snap('9dau');
+console.log(await ev(`JSON.stringify({s:app.game.state,t:app.game.trials.cur?.state,tier:app.tier,dead:app.dead})`)); report(); await close();
+const B = await Promise.all(S.map((f) => sharp(f).resize(1000).toBuffer())), h = (await sharp(B[0]).metadata()).height; for (let k = 0; k < B.length; k += 4) await sharp({ create: { width: 2000, height: h * 2, channels: 3, background: '#000' } }).composite(B.slice(k, k + 4).map((b, i) => ({ input: b, left: (i % 2) * 1000, top: (i >> 1) * h }))).jpeg({ quality: 86 }).toFile(`${out}/_${k / 4}.jpg`);

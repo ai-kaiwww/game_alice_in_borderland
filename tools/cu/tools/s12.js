@@ -1,0 +1,1 @@
+[{shot:'i1'},{ev:"document.querySelector('#mb button').click();0"},{w:2600},{shot:'i2'},{ev:"window.G0=app.game;window.P=G0.player;P.enter(G0.myCar);({touch:app.input.touch,tier:app.tier,w:app.pipe.w})"},{w:600},{shot:'i3'},{ev:"app.pause();0"},{w:300},{shot:'i4'}]

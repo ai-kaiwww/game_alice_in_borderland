@@ -1,0 +1,2 @@
+// node ev.mjs "<biểu thức async>" : chạy trong trang game đã tải
+import puppeteer from 'puppeteer-core';const b=await puppeteer.connect({browserURL:'http://127.0.0.1:9333',defaultViewport:null});const c=await b.createBrowserContext(),p=await c.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://127.0.0.1:5173/');await p.waitForFunction("window.app&&(app.last||app.dead)",{timeout:60000,polling:200});console.log(await p.evaluate(`(async()=>{${process.argv[2]}})()`));await c.close();b.disconnect();
