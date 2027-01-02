@@ -52,11 +52,28 @@ def rise(d, f0=240, f1=5200):
 def boom(d=3.4): t = tt(d); f = 33 + 50 * np.exp(-t * 11); return np.tanh(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.45) * 1.6) * .9
 def bass(n, d): t = tt(d); f = hz(n); s = 2 * ((f * t) % 1) - 1; x = flt(s, 'low', 330) + .7 * np.sin(2 * np.pi * f * t); return x * (1 - np.exp(-t * 260)) * np.exp(-t * 5.2) * .55
 
+if P.get('em'):  # chế độ êm: không răng cưa, không rung nhanh, không hai nốt kề nhau đánh nhau
+    def brass(n, d=2.6): t = tt(d); f = hz(n); x = sum(a * np.sin(2 * np.pi * f * k * t) for k, a in ((1, 1), (2, .42), (3, .16), (4, .06))); return x * (1 - np.exp(-t * 9)) * np.exp(-t * 1.5) * .8
+    def kick(d=.5, f0=118, f1=41): t = tt(d); f = f1 + (min(f0, 90) - f1) * np.exp(-t * 26); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7.5) * (1 - np.exp(-t * 500)) * .7
+    def drum(f=62, d=1.5, hard=1.0): t = tt(d); x = sum(a * np.sin(2 * np.pi * f * r * t + p) * np.exp(-t * k) for r, a, k, p in ((1, 1, 3.8, 0), (1.59, .32, 6.5, .7), (2.14, .14, 9, 1.9))); return flt(x + flt(rng.standard_normal(len(t)), 'band', [180, 1100]) * np.exp(-t * 40) * .3 * hard, 'low', 900) * (1 - np.exp(-t * 400)) * .62
+    def boom(d=3.4): t = tt(d); f = 33 + 50 * np.exp(-t * 11); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.6) * .8
+    def bass(n, d): t = tt(d * 1.5); f = hz(n); x = np.sin(2 * np.pi * f * t) + .30 * np.sin(4 * np.pi * f * t) * np.exp(-t * 6); return x * (1 - np.exp(-t * 90)) * np.exp(-t * 5.0) * .6
+    def strings(ns, d, bright=900, att=.9, rel=1.1, trem=0):
+        if list(ns) == [81, 82]: ns = [69, 76]
+        t = tt(d + rel); L = np.zeros(len(t)); R = np.zeros(len(t))
+        for n in ns:
+            for k in range(3):
+                f = hz(n) * 2 ** (rng.normal(0, 3) / 1200); ph = 2 * np.pi * f * t + rng.random() * 6; q = np.sin(ph) + .22 * np.sin(2 * ph) + .07 * np.sin(3 * ph); a = rng.random() * np.pi / 2; L += q * np.cos(a); R += q * np.sin(a)
+        e = (np.minimum(1, t / max(att, .25)) * np.minimum(1, np.maximum(0, (d + rel - t) / rel))) ** 1.4; return np.stack([L, R], 1) / (len(ns) * 2.6) * e[:, None]
+    _don = rise
+    def rise(d, f0=240, f1=5200): return _don(d, 180, 1500) * .6
+
 # ---- bài: Rê thứ, bốn hợp âm; câu nhạc năm nốt của riêng VẮNG (Rê, La, Son thăng, La, Fa)
 CH = [[38, 50, 57, 62, 65], [34, 46, 53, 58, 65], [31, 43, 50, 58, 62], [33, 45, 52, 56, 61]]
 MOTIF = [(0, 74), (1, 81), (1.5, 80), (2, 81), (3, 77)]
+if P.get('em'): MOTIF = [(0, 74), (1, 81), (1.5, 86), (2, 81), (3, 69)]  # bỏ hai nốt kề nhau (81, 80): cùng ngân thì đánh nhau 50 lần mỗi giây, nghe rè
 def drone(t, d, g=.5):
-    q = tt(d); x = np.sin(2 * np.pi * hz(26) * q) + .5 * np.sin(2 * np.pi * hz(38) * q * 1.001) + .25 * flt(rng.standard_normal(len(q)), 'band', [70, 210]); e = np.minimum(1, q / 1.4) * np.minimum(1, (d - q) / 1.2); put('low', x * e * .5, t, g * .36)
+    q = tt(d); x = np.sin(2 * np.pi * hz(26) * q) + .5 * np.sin(2 * np.pi * hz(38) * q * 1.001) + .25 * flt(rng.standard_normal(len(q)), 'band', [70, 210]); e = np.minimum(1, q / 1.4) * np.minimum(1, (d - q) / 1.2); put('low', np.sin(2 * np.pi * hz(38) * q) * e * .5 if P.get('em') else x * e * .5, t, g * (.22 if P.get('em') else .36))
 def motif(t, g=.42, up=0, every=1):
     for k, (b, n) in enumerate(MOTIF):
         if k % every == 0: put('mid', bell(n + up), t + b * B, g * (1 if k != 2 else .8), [-.35, .3, -.1, .35, 0][k], .75)
@@ -108,6 +125,6 @@ q = tt(3.0); ir = rng.standard_normal((len(q), 2)) * (np.exp(-q * 2.5) * np.mini
 wet = np.stack([fftconvolve(bus['wet'][:, k], ir[:, k])[:N] for k in (0, 1)], 1)
 low = bus['low']; low = np.repeat(low.mean(1, keepdims=True), 2, 1)  # trầm nằm giữa
 y = flt(low * .80 + flt(bus['mid'], 'high', 70) * 1.25 + bus['hit'] * .95 + wet * .62, 'high', 30)
-y = np.tanh(y / max(1e-9, np.percentile(np.abs(y), 99.93)) * .92); y = y / np.abs(y).max() * db(-1.5)
+y = y / max(1e-9, np.percentile(np.abs(y), 99.93)); y = np.where(np.abs(y) < .6, y, np.sign(y) * (.6 + .4 * np.tanh((np.abs(y) - .6) / .4))) if P.get('em') else np.tanh(y * .92); y = y / np.abs(y).max() * db(-1.5)
 wavfile.write(sys.argv[2], SR, (y * 32767).astype(np.int16)); json.dump({'bar': BAR, 'beat': B, 'mark': mark, 'T': T}, open(sys.argv[2] + '.json', 'w'))
 print('dài', round(T, 2), 's', mark)

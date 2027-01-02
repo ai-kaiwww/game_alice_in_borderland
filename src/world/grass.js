@@ -17,7 +17,7 @@ export class Grass {
   /** Ô này có cỏ không: hỏi đúng công thức mà shader dùng, nhớ lại kết quả. */
   has(R, i, j) { const q = j * R.N + i; if (R.memo[q] >= 0) return R.memo[q]; const S = R.o.S, x0 = i * S - SPAN / 2, z0 = j * S - SPAN / 2, n = Math.max(3, Math.ceil(S / 1.2)); let ok = 0; for (let a = 0; a <= n && !ok; a++) for (let b = 0; b <= n; b++) { const x = x0 + (S * a) / n, z = z0 + (S * b) / n; if (smooth(0.28, 0.8, this.f.at(x, z) + (this.f.no(x * 0.043, z * 0.043, 0) - 0.5) * 0.5 + (this.f.no(x * 0.17, z * 0.17, 2) - 0.5) * 0.35) > 0.004) { ok = 1; break; } } return (R.memo[q] = ok); }
   mat(o, i) {
-    const m = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.62 }), u = (this.u ??= { uPx: { value: 0.001 } }), R = { uR: { value: new THREE.Vector4(o.S, o.a, o.b, o.w) } };
+    const m = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.62 }), u = (this.u ??= { uPx: { value: 0.001 } }), R = { uR: { value: new THREE.Vector4(o.S, o.a, o.b, o.w) } }; if (!i) this.gan = R.uR.value; // gan.y: bán kính không mọc cỏ quanh ống kính (phim dùng để cỏ khỏi che mặt)
     return patch(m, 'grassB' + i, (s) => { Object.assign(s.uniforms, u, R);
       s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\n${GLSL_COMMON}\n attribute vec2 aO; attribute vec4 aC,aT; uniform vec4 uR; uniform float uPx; varying vec4 vG; varying vec3 vGP,vGN; varying float vE;`)
         .replace('#include <beginnormal_vertex>', /* glsl */`vec3 transformed=vec3(0.,-9999.,0.), objectNormal=vec3(0.,1.,0.); vG=vec4(0.); vGP=vec3(0.); vGN=objectNormal; vE=aT.y;

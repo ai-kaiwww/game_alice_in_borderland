@@ -18,7 +18,7 @@
   /** Năm Mộc bước ra trước cửa r mét. */
   const buoc = (r) => { for (const q of D.T.gate) if (q.f && !q.f.out) { q.f.pos.x = q.px + q.fx * r; q.f.pos.z = q.pz + q.fz * r; q.f.pos.y = g.col.ground(q.f.pos.x, q.f.pos.z, 1.2, 0.1); } };
   /** Năm Mộc xếp hình chữ V, mặt quay về phía nam: ai cũng thấy rõ mặt. */
-  const chuV = (x = 95, z = 98.4) => { [[-0.60, -0.85], [-1.16, -1.75], [0, 0], [1.16, -1.75], [0.60, -0.85]].forEach(([a, b], i) => { const f = D.T.gate[i].f; f.pos.set(x + a, g.col.ground(x + a, z + b, 1.2, 0.1), z + b); f.yaw = 0; f.gate = { ...f.gate, a: 0 }; f.talking = true; }); };
+  const chuV = D.chuV = (x = 95, z = 98.4) => { [[-0.60, -0.85], [-1.16, -1.75], [0, 0], [1.16, -1.75], [0.60, -0.85]].forEach(([a, b], i) => { const f = D.T.gate[i].f; f.pos.set(x + a, g.col.ground(x + a, z + b, 1.2, 0.1), z + b); f.yaw = 0; f.gate = { ...f.gate, a: 0 }; f.talking = true; }); };
   /** Hướng từ tâm sân ra cửa i (i lẻ được: 3.5 là giữa cửa 4 và 5). */
   const huong = (i, r, y) => { const a = D.T.gate[Math.floor(i)], b = D.T.gate[Math.min(4, Math.ceil(i))], k = i % 1, x = mix(a.px, b.px, k) - 95, z = mix(a.pz, b.pz, k) - 100, l = Math.hypot(x, z); return v(95 + (x / l) * r, y, 100 + (z / l) * r); };
   const SH = { hour: 21, seed: 7, pre: 1.2 };
@@ -32,6 +32,10 @@
   S.s06 = { hour: 6.95, han: 12.02, lamp: 1, setup: () => { D.an(62, 349.5, 1.0); P.body.hold = 1; D.noLamp(); }, tick: (t) => { const k = t / 1.8, n = Math.max(0, Math.floor((t + 0.3) / 0.6)); g.vit.han = 12.02 - n; if (n !== D.n1 && t > 0) { D.n1 = n; g.sound('tick', null, 2); } D.wrist(P, mix(0.34, 0.28, k), 0.30, mix(0.20, 0.06, k), 36, 0.02); } };
   S.s07 = { ...S.k05, like: 'k05', tick: (t, dt) => { S.k05.tick(t + 0.16, dt); } };
   S.s08 = { ...S.k06, like: 'k06', tick: (t, dt) => { S.k06.tick(t * 0.93, dt); } };
+  /** Hai lá bài đã thắng ở phần 1, 2: lật ra giữa màn hình. */
+  const tren = D.tren = () => { const c = document.querySelector('#tt .c'); c.style.bottom = 'auto'; c.style.top = '7%'; UI.$('#panel').style.translate = '0 52px'; };
+  S.s41 = { ...S.k29, like: 'k29', tick: (t, dt, d) => { S.k29.tick(t, dt, d); tren(); } };
+  S.s42 = { ...S.m29, like: 'm29', tick: (t, dt, d) => { S.m29.tick(t, dt, d); tren(); } };
   S.s09 = { ...S.k14, like: 'k14', hud: 0, tick: (t) => { S.k14.tick(t + 0.10); } };
   S.s10 = { ...S.m06, like: 'm06', tick: (t) => { S.m06.tick(t * 0.76); } };
   S.s11 = { ...S.k17, like: 'k17', tick: (t) => { S.k17.tick(t + 0.2); } };
@@ -54,7 +58,7 @@
   // ================================================================ hai người cuối
   S.s25 = { ...SH, hud: 1, setup: async () => { await D.cong({ on: [2, 4], out: [1, 3, 5], round: 4, an: [95, 100.6, PI] }); D.hud3 = (t) => cl(0.8 - Math.max(0, t) / 30); D.note = D.EN ? 'Two left.' : 'Chỉ còn hai người.'; }, tick: (t) => { const k = t / 2.4; pin(); P.body.lookAt = t < 1.2 ? head(cua(1).f) : head(cua(3).f); tho(cua(1).f, t, 0.5); tho(cua(3).f, t, 1.1); D.on(v(95, mix(1.75, 1.6, k), mix(107.8, 106.4, k)), v(95, mix(1.95, 1.85, k), 95), 56); } };
   S.s26 = { ...SH, pre: 1.5, setup: async () => { await D.cong({ on: [2, 4], out: [1, 3, 5], round: 4, an: [95, 98.4, PI] }); P.body.blink = 2.6; }, tick: (t) => { const k = t / 2.4; pin(); P.body.lookAt = t < 1.1 ? v(93.2, 1.62, 94) : v(96.8, 1.62, 94); P.body.vol = 0.5; if (t > 0.1 && t < 2.2) P.body.say = 0.2; key(P, 0.8, 0.6, 1.2, 2.0); quay(P, mix(1.16, 1.02, k), 0.22, 0, 36, 0); } };
-  const noi = (t, L) => L.some(([a, b]) => t > a && t < b);
+  const noi = (t, L) => { const M = D.phu?._mieng?.[D.S?.id]; return (M ? M.slice().sort((a, b) => Math.abs(a[0][0] - L[0][0]) - Math.abs(b[0][0] - L[0][0]))[0] : L).some(([a, b]) => t > a && t < b); };
   S.s27 = { ...SH, pre: 1.5, setup: async () => { await D.cong({ on: [2, 4], out: [1, 3, 5], round: 4 }); D.noAn = true; cua(1).f.body.blink = 3.3; }, tick: (t) => { const k = t / 4.8, f = cua(1).f, c = cua(1).p(1.2, 0.05, f.pos.y + f.body.h); pin(); D.nhin = () => c; f.body.say = noi(t, [[0.3, 0.75], [1.0, 2.6], [2.95, 4.35]]) ? 0.2 : 0; f.body.talk = 0; f.body.smile = mix(0.1, 0.95, sm((t - 2.4) / 1.8)); key(f, 0.9, 0.5, 1.2, 1.6); quay(f, mix(1.22, 0.80, sm(k)), 0.06, 0.01, 36, 0); } };
   S.s28 = { ...SH, pre: 1.5, setup: async () => { await D.cong({ on: [2, 4], out: [1, 3, 5], round: 4 }); D.noAn = true; D.M.body.blink = 1.2; }, tick: (t) => { const k = t / 3, f = D.M, c = cua(3).p(1.2, -0.1, f.pos.y + f.body.h), w = sm((t - 0.5) / 0.6) * (1 - sm((t - 2.0) / 0.5)); pin(); D.nhin = () => v(mix(c.x, f.pos.x + 0.5, w), mix(c.y, 0.75, w), mix(c.z, f.pos.z + 1.0, w)); f.body.say = noi(t, [[0.25, 0.5], [0.85, 1.85], [2.05, 2.95]]) ? 0.2 : 0; f.body.sad = 0.35 * sm((t + 0.4) / 0.8); tho(f, t, 0.02); tho(f, t, 1.75); key(f, -0.8, 0.5, 1.2, 1.7); quay(f, mix(1.18, 1.02, k), -0.14, 0.01, 38, 0); } };
   S.s29 = { ...SH, setup: async () => { await D.cong({ on: [2, 4], out: [1, 3, 5], round: 4, an: [95, 99.2, PI] }); }, tick: (t) => { const k = t / 3; pin(); P.body.lookAt = t < 1.0 ? head(cua(1).f) : t < 2 ? head(cua(3).f) : v(95, 1.4, 93); tho(cua(3).f, t, 0.8); tho(cua(1).f, t, 1.7); D.on(v(95, mix(1.55, 1.7, k), mix(103.9, 104.6, k)), v(95, mix(1.72, 1.78, k), 95), 60); } };

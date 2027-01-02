@@ -1,3 +1,4 @@
+import * as speech from './entities/speech.js';
 import { $t, LANG, isEN } from './core/lang.js';
 document.documentElement.lang = LANG; if (isEN) document.title = 'VẮNG: City of Forty Cards';
 import './style.css';
@@ -23,7 +24,7 @@ import { UI } from './ui/ui.js';
 
 const cv = document.getElementById('c'), r = new THREE.WebGLRenderer({ canvas: cv, antialias: false, powerPreference: 'high-performance', stencil: false }); r.info.autoReset = false; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.outputColorSpace = THREE.LinearSRGBColorSpace; r.toneMapping = THREE.NoToneMapping;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(58, innerWidth / innerHeight, 0.12, 14000), input = new Input(cv), ui = new UI(document.getElementById('ui')), audio = new Sound();
-const app = (window.app = { r, scene, camera, input, ui, audio, last: 0, dead: false, held: false, tier: 'high', Person, CAST, stranger, addModel, loadOne, mulberry }), tick = () => new Promise((f) => setTimeout(f));
+const app = (window.app = { r, scene, camera, input, ui, audio, last: 0, dead: false, held: false, tier: 'high', Person, CAST, stranger, addModel, loadOne, mulberry, speech }), tick = () => new Promise((f) => setTimeout(f));
 const TIERS = ['low', 'medium', 'high', 'ultra'];
 async function boot() {
   const T0 = performance.now(), lap = (app.lap = []), mark = (n) => lap.push(n + ' ' + Math.round(performance.now() - T0)); ui.load(0.03, $t('Đang đánh thức Kasumi…')); G.uNoise.value = makeNoiseTexture(); const skins = (app.skins = new Skins(r)), [pack, folk, moves] = await Promise.all([loadProps(), loadPeople(), loadMotion(), skins.small(), document.fonts.ready]); initPeople(folk, moves); mark('tệp');
@@ -54,7 +55,7 @@ async function warm(game, sky, fx, pipe, city) {
   const P = [[[20, 1.7, 52], [20, 7, -30], 10], [[189, 2, 60], [189, 1, -60], 10], [[-262, 4, 58], [-268, 4, 38], 22]]; for (const [c, l, h] of P) { fx.strike(20, 0, 20); fx.motes({ x: 20, y: 0, z: 20 }, 4); game.lampL.intensity = 20; app.shot(c, l, 58, h); ui.load(0.9 + 0.03 * (P.findIndex((q) => q[0] === c) + 1), $t('Pha màu ánh sáng…')); await tick(); }
   // người đứng sát máy quay và bộ đồ nghề đấu trường cũng phải lên hình một lần, nếu không lần đầu gặp sẽ khựng
   const T = game.trials, d = T.desks[0], b = game.player.body, f = game.town.list[2]; for (const q of T.desks) q.stage ??= q.C.stage?.(T); T.cur = new d.C(T); T.cur.setup(); game.player.pos.set(20, 0, 3); f.pos.set(20.9, 0, 3); for (const q of [b, f.body]) { q.root.visible = true; q.near = 1; } b.root.position.set(20, 0, 3); f.body.root.position.set(20.9, 0, 3); const gone = b.u.uGone.value; b.u.uGone.value = 0.4; app.shot([20.4, 1.6, 5.4], [20.4, 1.2, 3], 50, 20); app.shot([20.4, 1.6, 5.4], [20.4, 1.2, 3], 50, 10); b.u.uGone.value = gone; T.abort(); await tick();
-  fx.bt = 0.001; game.cine = null; void city; void pipe;
+  for (const b of fx.rays) b.bt = Math.min(b.bt, 0.001); fx.lit = true; game.cine = null; void city; void pipe;
 }
 /** Đo máy bằng vài khung hình thật rồi chọn mức đồ họa. */
 async function calibrate() {

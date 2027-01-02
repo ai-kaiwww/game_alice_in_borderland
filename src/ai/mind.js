@@ -5,9 +5,9 @@ import { clamp } from '../core/util.js';
  * tin nghe được kèm nguồn và độ chắc, biết nói dối khi có lợi và biết nhận ra bị lừa.
  */
 export const ACT = { // sức nặng đạo đức của từng việc: [đổi độ tin, độ nhớ]
-  give: [0.22, 0.7], save: [0.42, 1], share: [0.12, 0.4], keep: [0.16, 0.6], yield: [0.18, 0.65], shove: [-0.26, 0.85], crowd: [-0.15, 0.55], break: [-0.34, 0.95], lie: [-0.38, 1], leave: [-0.12, 0.4], greet: [0.03, 0.1], win: [0.05, 0.3],
+  give: [0.22, 0.7], save: [0.42, 1], share: [0.12, 0.4], keep: [0.16, 0.6], yield: [0.18, 0.65], shove: [-0.26, 0.85], crowd: [-0.15, 0.55], break: [-0.34, 0.95], lie: [-0.38, 1], leave: [-0.12, 0.4], greet: [0.03, 0.1], win: [0.05, 0.3], accuse: [-0.20, 0.7],
 };
-const SAY = { give: $t('cho đồ ăn'), save: $t('cứu người'), share: $t('chỉ đường thật'), keep: $t('giữ lời hứa'), yield: $t('nhường chỗ'), shove: $t('xô người khác'), crowd: $t('chen vào làm tắt đèn'), break: $t('thất hứa'), lie: $t('nói dối'), leave: $t('bỏ đi giữa chừng'), win: $t('qua được một trò'), greet: $t('chào hỏi') };
+const SAY = { give: $t('cho đồ ăn'), save: $t('cứu người'), share: $t('chỉ đường thật'), keep: $t('giữ lời hứa'), yield: $t('nhường chỗ'), shove: $t('xô người khác'), crowd: $t('chen vào làm tắt đèn'), break: $t('thất hứa'), lie: $t('nói dối'), leave: $t('bỏ đi giữa chừng'), win: $t('qua được một trò'), accuse: $t('chỉ nhầm người'), greet: $t('chào hỏi') };
 export class Mind {
   /** trait: warm, honest, sharp, brave, greed trong khoảng 0..1 */
   constructor(id, name, trait) { this.id = id; this.name = name; this.trait = trait; this.rel = {}; this.mem = []; this.claims = []; this.told = {}; this.promise = null; }

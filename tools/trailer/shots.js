@@ -2,8 +2,8 @@
 (() => {
   const { g, P, I, A, UI, sky, cam, cl, mix, sm, wrap, v } = D, S = D.shots, PI = Math.PI, fx = g.fx, BAR = 0.5599 * 4, B = 0.5599;
   /** Cột sáng phụ cho cảnh nhìn xa: to hơn để thấy được từ vài trăm mét. */
-  D.beams = []; D.beam = (x, z, w, at) => { const m = fx.beam.clone(); m.material = fx.beam.material.clone(); m.material.uniforms.uTime = fx.beam.material.uniforms.uTime; m.material.uniforms.uNoise = fx.beam.material.uniforms.uNoise; m.material.uniforms.uQ = fx.beam.material.uniforms.uQ; m.position.set(x, 0, z); m.visible = false; g.scene.add(m); const b = { m, w, at }; D.beams.push(b); return b; };
-  D.beamTick = (t) => { for (const b of D.beams) { const a = t - b.at, k = a < 0 ? 0 : Math.min(1, a * 9) * Math.min(1, Math.max(0, 2.6 - a) * 1.3), w = b.w * (0.35 + 0.65 * Math.min(1, Math.max(0, a) * 3)); b.m.visible = k > 0.001; b.m.scale.set(w, 900, w); b.m.material.uniforms.k.value = k; } };
+  D.beams = []; D.beam = (x, z, w, at) => { const m = fx.ray().beam; m.position.set(x, 0, z); m.material.uniforms.hd.value = 0; m.material.uniforms.co.value = 0.3; const b = { m, w, at }; D.beams.push(b); return b; };
+  D.beamTick = (t) => { for (const b of D.beams) { const a = t - b.at, k = a < 0 ? 0 : Math.min(1, a * 9) * Math.min(1, Math.max(0, 2.6 - a) * 1.3), w = b.w * (0.35 + 0.65 * Math.min(1, Math.max(0, a) * 3)); b.m.visible = k > 0.001; b.m.material.uniforms.wd.value = w; b.m.material.uniforms.tt.value = Math.max(0, a); b.m.material.uniforms.k.value = k; } };
   /** Một người bị Vành chiếu: tan thành đốm sáng. */
   D.vanish = (f) => { f.dying = 0.001; f.out = true; fx.strike(f.pos.x, f.pos.y, f.pos.z); g.sound('beam', f.pos, 1.6); g.sound('gone', f.pos, 1.3); };
   D.fading = (f, dt) => { if (!f?.dying) return; f.dying += dt; f.body.gone = Math.min(1.1, Math.max(0, f.dying - 0.35) / 1.5); f.body.sad = 1; f.body.lookAt = null; f.body.update(dt, 0); if (f.dying > 0.3 && f.dying < 1.9) fx.motes(f.pos, 5); if (f.dying > 2.2) { f.body.root.visible = false; f.alive = false; f.dying = 0; } };

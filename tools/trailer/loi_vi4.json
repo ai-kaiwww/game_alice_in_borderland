@@ -1,0 +1,273 @@
+[
+ {
+  "id": "n01",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Chín người. Một kẻ không phải là người.",
+  "chu": "<b>Chín người</b>.|Một kẻ|<b>không phải là người</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Và tất cả... đang nhìn vào bạn.",
+  "chu": "Và tất cả…|đang <b>nhìn vào bạn</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Bạn lạc vào một thành phố không còn ai. Muốn sống, mỗi đêm phải thắng một trò chơi.",
+  "chu": "Bạn lạc vào một|thành phố <b>không còn ai</b>.|Muốn sống,|mỗi đêm phải|<b>thắng một trò chơi</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Ở đây có những bản sao, giống người thật tới từng sợi tóc.",
+  "chu": "Ở đây có những <b>bản sao</b>,|giống người thật|<b>tới từng sợi tóc</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Dấu hiệu của chúng: đồng hồ đếm lên.",
+  "chu": "Dấu hiệu của chúng:|<b>đồng hồ đếm lên</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Và đồng hồ của bạn... cũng đang đếm lên.",
+  "chu": "Và đồng hồ của bạn…|<b>cũng đang đếm lên</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "k01",
+  "voice": "Quốc Tuấn",
+  "text": "Thấy chưa? Nó là bản sao đó!",
+  "take": 5,
+  "chu": "«Thấy chưa?|Nó là <b>bản sao</b> đó!»",
+  "temp": 0.95
+ },
+ {
+  "id": "n07",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Đêm thứ tư. Trò chơi tên là: Cân Nỗi Sợ.",
+  "chu": "Đêm thứ tư.|Trò chơi tên là|<b>Cân Nỗi Sợ</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Cái cân này không đo cân nặng. Nó đo nỗi sợ.",
+  "chu": "Cái cân này|không đo cân nặng.|Nó đo <b>nỗi sợ</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Người thật biết sợ, nên nặng. Bản sao không biết sợ, nên nhẹ.",
+  "chu": "Người thật biết sợ,|<b>nên nặng</b>.|Bản sao không biết sợ,|<b>nên nhẹ</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Chỉ được cân hai lần. Chỉ sai người, bạn tan biến.",
+  "chu": "Chỉ được cân|<b>hai lần</b>.|Chỉ sai người,|<b>bạn tan biến</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Chín người. Hai lần cân. Là bạn, bạn chia thế nào?",
+  "chu": "Chín người.|Hai lần cân.|Là bạn,|<b>bạn chia thế nào?</b>",
+  "rate": 4.5
+ },
+ {
+  "id": "a01",
+  "voice": "Minh Quân",
+  "text": "Chia ba nhóm. Tôi lên trước.",
+  "take": 5,
+  "chu": "«Chia <b>ba nhóm</b>.|Tôi lên trước.»"
+ },
+ {
+  "id": "n12",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Lần một. Bên trái là bạn, Khải, và dì Sáu.",
+  "chu": "<b>Lần một.</b>|Bên trái là bạn,|Khải và Dì Sáu.",
+  "rate": 4.5
+ },
+ {
+  "id": "n13",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Bên trái... bay lên.",
+  "chu": "Bên trái…|<b>bay lên</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Bản sao đứng ngay cạnh bạn. Hoặc... chính là bạn.",
+  "chu": "Bản sao đứng|<b>ngay cạnh bạn</b>.|Hoặc…|<b>chính là bạn</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "k02",
+  "voice": "Quốc Tuấn",
+  "text": "Còn cân gì nữa! Là nó chứ ai!",
+  "take": 5,
+  "chu": "«Còn cân gì nữa!|<b>Là nó</b> chứ ai!»",
+  "temp": 1.0
+ },
+ {
+  "id": "m01",
+  "voice": "Xuân Vĩnh",
+  "text": "Khoan đã. Còn một lần cân.",
+  "take": 5,
+  "chu": "«Khoan đã.|Còn <b>một lần cân</b>.»",
+  "temp": 0.9
+ },
+ {
+  "id": "n15",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Lần cuối. Chỉ còn bạn, và Khải.",
+  "chu": "<b>Lần cuối.</b>|Chỉ còn bạn, và Khải.",
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Đĩa của ai bay lên... người đó là bản sao.",
+  "chu": "Đĩa của ai bay lên…|người đó|<b>là bản sao</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Còn Khải... chưa từng biết sợ.",
+  "chu": "Còn Khải…|<b>chưa từng biết sợ</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "a02",
+  "voice": "Minh Quân",
+  "text": "Khải. Là bản sao.",
+  "take": 5,
+  "chu": "«Khải…|là <b>bản sao</b>.»",
+  "temp": 0.85
+ },
+ {
+  "id": "k03",
+  "voice": "Quốc Tuấn",
+  "text": "Giỏi lắm. Nhưng bạn có biết, đồng hồ đếm lên là của ai không?",
+  "take": 5,
+  "chu": "«Giỏi lắm.|Nhưng bạn có biết|đồng hồ đếm lên|<b>là của ai không?</b>»",
+  "temp": 0.8
+ },
+ {
+  "id": "k04",
+  "voice": "Quốc Tuấn",
+  "text": "Của người... đã từng thắng trò chơi này.",
+  "take": 5,
+  "chu": "«Của người…|đã <b>từng thắng</b>|trò chơi này.»",
+  "temp": 0.8
+ },
+ {
+  "id": "n19",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Bạn từng thắng. Từng thoát khỏi đây.",
+  "chu": "Bạn <b>từng thắng</b>.|Từng <b>thoát khỏi đây</b>.",
+  "rate": 4.5
+ },
+ {
+  "id": "n20",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "text": "Vậy tại sao... bạn lại quay về?",
+  "chu": "Vậy tại sao…|bạn lại <b>quay về</b>?",
+  "rate": 4.5
+ },
+ {
+  "id": "n21",
+  "voice": "Ngọc Huyền",
+  "text": "Đây là một game sinh tồn, kiểu Alice in Borderland.",
+  "take": 5,
+  "chu": "Đây là một|<b>game sinh tồn</b>|kiểu Alice in Borderland.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n22",
+  "voice": "Ngọc Huyền",
+  "text": "Mỗi trận thắng, bạn giành được một lá bài. Và phải gom cho đủ cả bộ.",
+  "take": 5,
+  "chu": "Mỗi trận thắng,|bạn giành được|<b>một lá bài</b>.|Và phải gom|<b>cho đủ cả bộ</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n23",
+  "voice": "Ngọc Huyền",
+  "text": "Cái cân bắt đầu nghiêng. Không ai dám thở.",
+  "take": 5,
+  "chu": "Cái cân|<b>bắt đầu nghiêng</b>.|Không ai dám thở.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n24",
+  "voice": "Ngọc Huyền",
+  "text": "Rồi một bên, từ từ chìm xuống.",
+  "take": 5,
+  "chu": "Rồi một bên|từ từ <b>chìm xuống</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n17",
+  "voice": "Ngọc Huyền",
+  "text": "Là bạn. Vì bạn đang sợ.",
+  "take": 5,
+  "chu": "<b>Là bạn.</b>|Vì bạn <b>đang sợ</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

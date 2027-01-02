@@ -1,0 +1,235 @@
+[
+ {
+  "id": "n01",
+  "text": "Bảy người. Bảy lá phiếu kín. Ai nhiều phiếu nhất, tan biến.",
+  "chu": "<b>Bảy người</b>.|<b>Bảy lá phiếu kín</b>.|Ai nhiều phiếu nhất,|<b>tan biến</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Và một người trong số đó, đang mang khuôn mặt của bạn.",
+  "chu": "Và một người trong số đó|đang mang|<b>khuôn mặt của bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Còn bạn thật, đang bị nhốt trong tấm gương, dưới chân họ.",
+  "chu": "Còn <b>bạn thật</b>|đang bị nhốt trong tấm gương|<b>dưới chân họ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Trò thứ mười hai tên là, Phiếu Kín. Lá chín cơ.",
+  "chu": "Trò thứ mười hai tên là|<b>Phiếu Kín</b>.|Lá <b>chín cơ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "text": "Vòng một. Ai cũng sợ, nên bỏ phiếu lung tung. Người này, ba phiếu.",
+  "chu": "<b>Vòng một</b>.|Ai cũng sợ,|nên bỏ phiếu lung tung.|Người này <b>ba phiếu</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "y01",
+  "text": "Khoan. Nếu ai cũng đúng một phiếu, thì không ai nhiều nhất.",
+  "chu": "«<b>Khoan.</b>|Nếu ai cũng <b>đúng một phiếu</b>,|thì không ai nhiều nhất.»",
+  "voice": "Thục Đoan",
+  "take": 5
+ },
+ {
+  "id": "n07",
+  "text": "Họ hẹn nhau. Mỗi người, bỏ phiếu cho người bên phải mình.",
+  "chu": "Họ <b>hẹn nhau</b>.|Mỗi người bỏ phiếu cho|người <b>bên phải</b> mình.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Vòng hai. Một. Một. Một. Không ai tan biến.",
+  "chu": "<b>Vòng hai</b>.|<b>Một</b>.|<b>Một</b>.|<b>Một</b>.|Không ai tan biến.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "text": "Vòng ba. Vẫn lời hẹn đó. Nhưng lần này, có người hai phiếu.",
+  "chu": "<b>Vòng ba</b>.|Vẫn lời hẹn đó.|Nhưng lần này|có người <b>hai phiếu</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Có kẻ, đã phá lời hẹn.",
+  "chu": "Có kẻ|đã <b>phá lời hẹn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "k01",
+  "text": "Là người này! Người này không phải An!",
+  "chu": "«Là người này!|Người này <b>không phải An</b>!»",
+  "voice": "Quốc Tuấn",
+  "take": 5
+ },
+ {
+  "id": "n11",
+  "text": "Ai cũng tin. Nhưng bạn nhìn thấy, những con số.",
+  "chu": "Ai cũng tin.|Nhưng bạn nhìn thấy|<b>những con số</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "text": "Bình có hai phiếu. Nguyệt, không có phiếu nào.",
+  "chu": "Bình có <b>hai phiếu</b>.|Nguyệt|<b>không có phiếu nào</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n13",
+  "text": "Vậy ai là kẻ phản bội? Bạn có ba giây.",
+  "chu": "Vậy <b>ai</b> là kẻ phản bội?|Bạn có <b>ba giây</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "text": "Ai cũng bỏ cho người bên phải. Vậy người bỏ cho Nguyệt, phải là người bên trái cô ấy.",
+  "chu": "Ai cũng bỏ cho người <b>bên phải</b>.|Vậy người bỏ cho Nguyệt|phải là người <b>bên trái</b> cô ấy.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Là Mộc.",
+  "chu": "Là <b>Mộc</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "text": "Bạn đập vào mặt gương. Không ai nghe. Chỉ có một người, biết nhìn xuống.",
+  "chu": "Bạn <b>đập</b> vào mặt gương.|Không ai nghe.|Chỉ có một người|biết <b>nhìn xuống</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "s01",
+  "text": "Không phải An. Là Mộc.",
+  "chu": "«Không phải An.|Là <b>Mộc</b>.»",
+  "voice": "Mỹ Duyên",
+  "take": 5
+ },
+ {
+  "id": "n17",
+  "text": "Vòng bốn. Bốn phiếu.",
+  "chu": "<b>Vòng bốn</b>.|<b>Bốn phiếu</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "m01",
+  "text": "Cuối cùng, bạn cũng nhận ra.",
+  "chu": "«Cuối cùng,|bạn cũng <b>nhận ra</b>.»",
+  "voice": "Xuân Vĩnh",
+  "take": 5
+ },
+ {
+  "id": "n18",
+  "text": "Người bạn kéo về hôm đó, chưa bao giờ là Mộc.",
+  "chu": "Người bạn kéo về hôm đó|<b>chưa bao giờ</b> là Mộc.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n19",
+  "text": "Cả nhóm thắng, lá chín cơ. Còn người mang mặt bạn, cúi xuống.",
+  "chu": "Cả nhóm thắng lá <b>chín cơ</b>.|Còn người mang mặt bạn|<b>cúi xuống</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "b01",
+  "text": "Tôi từng đứng ở chỗ bạn. Tôi đã thắng đủ bốn mươi lá.",
+  "chu": "«Tôi từng đứng ở <b>chỗ bạn</b>.|Tôi đã thắng đủ|<b>bốn mươi lá</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "nhanh": 0.96
+ },
+ {
+  "id": "n20",
+  "text": "Người đó, là bạn. Bạn của sau này.",
+  "chu": "Người đó <b>là bạn</b>.|Bạn của <b>sau này</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "b02",
+  "text": "Đừng thắng nữa.",
+  "chu": "«<b>Đừng thắng nữa.</b>»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "nhanh": 0.96
+ },
+ {
+  "id": "n21",
+  "text": "Nếu là bạn, bạn có chơi tiếp không?",
+  "chu": "Nếu là bạn,|bạn có <b>chơi tiếp</b> không?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

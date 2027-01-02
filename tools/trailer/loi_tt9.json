@@ -1,0 +1,270 @@
+[
+ {
+  "id": "n01",
+  "text": "Ba cái nút. Một nút đưa bạn lên. Hai nút kia, làm bạn tan biến.",
+  "chu": "<b>Ba</b> cái nút.|Một nút đưa bạn <b>lên</b>.|Hai nút kia|làm bạn <b>tan biến</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Cả ba nút đều biết nói. Và có một lời, là nói dối.",
+  "chu": "Cả ba nút đều <b>biết nói</b>.|Và có một lời|là <b>nói dối</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Trò thứ chín tên là, Thang Nói Dối. Lá mười rô.",
+  "chu": "Trò thứ chín tên là|<b>Thang Nói Dối</b>.|Lá <b>mười rô</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Luật chỉ có một câu. Mỗi tầng, có đúng một lời nói dối.",
+  "chu": "Luật chỉ có một câu.|Mỗi tầng,|có <b>đúng một</b> lời nói dối.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "t01",
+  "text": "Tầng một. Có một nút đúng.",
+  "chu": "«Tầng một.|Có <b>một nút đúng</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "loa": 1
+ },
+ {
+  "id": "n06",
+  "text": "Nút một và nút hai, đều nói mình đúng. Nút ba nói, nút hai sai.",
+  "chu": "<b>Nút 1</b> và <b>nút 2</b>|đều nói mình đúng.|<b>Nút 3</b> nói nút 2 sai.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n07",
+  "text": "Không thể có hai nút đúng. Vậy một trong hai đang nói dối, và nút ba nói thật.",
+  "chu": "Không thể có <b>hai</b> nút đúng.|Vậy một trong hai|đang <b>nói dối</b>,|và nút 3 <b>nói thật</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Nút hai sai. Bạn bấm nút một.",
+  "chu": "Nút 2 sai.|Bạn bấm <b>nút 1</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "text": "Tầng hai. Người này không chịu nghĩ.",
+  "chu": "<b>Tầng hai</b>.|Người này <b>không chịu nghĩ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Tầng ba. Càng lên cao, ba cái nút càng nói khéo.",
+  "chu": "<b>Tầng ba</b>.|Càng lên cao,|ba cái nút càng <b>nói khéo</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "text": "Tầng cuối. Nút một nói, tôi là nút sai.",
+  "chu": "<b>Tầng cuối</b>.|Nút 1 nói:|<b>tôi là nút sai</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "text": "Nút hai nói, tôi là nút sai. Nút ba nói, hai nút kia nói thật.",
+  "chu": "Nút 2 nói:|<b>tôi là nút sai</b>.|Nút 3 nói:|<b>hai nút kia nói thật</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "k01",
+  "text": "Nút ba! Chắc chắn là nút ba!",
+  "chu": "«Nút ba!|Chắc chắn là <b>nút ba</b>!»",
+  "voice": "Quốc Tuấn",
+  "take": 5
+ },
+ {
+  "id": "n13",
+  "text": "Nghe rất hợp lý. Ai cũng đưa tay, về phía nút ba.",
+  "chu": "Nghe rất <b>hợp lý</b>.|Ai cũng đưa tay|về phía <b>nút 3</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "text": "Còn mười giây. Bạn thử nghĩ lại đi.",
+  "chu": "Còn <b>mười giây</b>.|Bạn thử <b>nghĩ lại</b> đi.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Nếu nút một nói dối, thì nút ba cũng nói dối. Vậy là hai lời nói dối. Sai luật.",
+  "chu": "Nếu nút 1 nói dối,|thì nút 3 <b>cũng nói dối</b>.|Vậy là <b>hai</b> lời nói dối.|<b>Sai luật</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "text": "Vậy cả ba nút, đều nói thật.",
+  "chu": "Vậy cả ba nút|đều <b>nói thật</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "a01",
+  "text": "Khoan. Còn một câu nữa.",
+  "chu": "«Khoan.|Còn <b>một câu nữa</b>.»",
+  "voice": "Minh Quân",
+  "take": 5
+ },
+ {
+  "id": "n17",
+  "text": "Câu đầu tiên. Câu mà ai cũng nghe, nhưng không ai để ý.",
+  "chu": "<b>Câu đầu tiên</b>.|Câu mà ai cũng nghe,|nhưng <b>không ai để ý</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "t02",
+  "text": "Tầng này, có một nút đúng.",
+  "chu": "«Tầng này|có <b>một nút đúng</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "loa": 1
+ },
+ {
+  "id": "n18",
+  "text": "Chiếc thang, mới là kẻ nói dối. Không có nút nào đúng cả.",
+  "chu": "<b>Chiếc thang</b>|mới là kẻ nói dối.|<b>Không có nút nào</b> đúng cả.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "a02",
+  "text": "Đừng ai bấm gì hết!",
+  "chu": "«<b>Đừng ai bấm</b> gì hết!»",
+  "voice": "Minh Quân",
+  "take": 5
+ },
+ {
+  "id": "n19",
+  "text": "Khải rụt tay lại, vừa kịp. Người kia, thì không.",
+  "chu": "Khải <b>rụt tay</b> lại,|vừa kịp.|Người kia thì <b>không</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n20",
+  "text": "Bốn người ở lại. Bạn thắng, lá mười rô.",
+  "chu": "<b>Bốn</b> người ở lại.|Bạn thắng|lá <b>mười rô</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "y01",
+  "text": "Bạn có thấy giọng đó, quen không?",
+  "chu": "«Bạn có thấy giọng đó|<b>quen không</b>?»",
+  "voice": "Thục Đoan",
+  "take": 5
+ },
+ {
+  "id": "n21",
+  "text": "Bạn lắng nghe lần nữa.",
+  "chu": "Bạn <b>lắng nghe</b> lần nữa.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "t03",
+  "text": "Tầng này, có một nút đúng.",
+  "chu": "«Tầng này|có <b>một nút đúng</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "loa": 2
+ },
+ {
+  "id": "n22",
+  "text": "Giọng nói trong thang, là giọng của bạn.",
+  "chu": "Giọng nói trong thang|là <b>giọng của bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n23",
+  "text": "Mà khoan. Trong thang có bốn người. Sao bảng điện, lại ghi năm?",
+  "chu": "Mà khoan.|Trong thang có <b>bốn</b> người.|Sao bảng điện|lại ghi <b>năm</b>?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n24",
+  "text": "Vậy người thứ năm, đang đứng ở đâu?",
+  "chu": "Vậy <b>người thứ năm</b>|đang đứng ở đâu?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

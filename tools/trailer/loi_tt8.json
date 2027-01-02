@@ -1,0 +1,218 @@
+[
+ {
+  "id": "n01",
+  "text": "Đây là bạn. Còn kia, là bạn của mười giây trước.",
+  "chu": "Đây là <b>bạn</b>.|Còn kia là bạn,|của <b>mười giây trước</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Đừng để nó chạm vào bạn. Vì chạm, là tan biến.",
+  "chu": "Đừng để nó <b>chạm</b> vào bạn.|Vì chạm là <b>tan biến</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Trò thứ tám tên là, Mười Giây Trước. Lá tám cơ.",
+  "chu": "Trò thứ tám tên là|<b>Mười Giây Trước</b>.|Lá <b>tám cơ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Mỗi bước bạn đi, mười giây sau, quá khứ của bạn sẽ đi lại y hệt.",
+  "chu": "Mỗi bước bạn đi,|mười giây sau,|<b>quá khứ</b> của bạn|sẽ đi lại <b>y hệt</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "text": "Đứng yên một chỗ, là chính bạn đâm vào bạn.",
+  "chu": "Đứng yên một chỗ,|là chính bạn <b>đâm vào bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n07",
+  "text": "Vậy mà mỗi vòng, ai cũng phải đứng lại, thắp một ngọn đèn.",
+  "chu": "Vậy mà mỗi vòng,|ai cũng phải <b>đứng lại</b>,|thắp một <b>ngọn đèn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Người này đứng lâu hơn một giây.",
+  "chu": "Người này đứng lâu hơn|<b>một giây</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "text": "Vòng cuối. Khoảng sân bắt đầu nhớ lại.",
+  "chu": "Vòng cuối.|Khoảng sân bắt đầu|<b>nhớ lại</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Tuệ. Dì Sáu. Và Mộc.",
+  "chu": "<b>Tuệ</b>.|<b>Dì Sáu</b>.|Và <b>Mộc</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "text": "Đó là mười giây cuối cùng của những người bạn đã mất.",
+  "chu": "Đó là mười giây <b>cuối cùng</b>|của những người bạn|đã <b>mất</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "y01",
+  "text": "Chạm vào họ đi!",
+  "chu": "«<b>Chạm</b> vào họ đi!»",
+  "voice": "Thục Đoan",
+  "take": 5,
+  "temp": 1.0
+ },
+ {
+  "id": "k01",
+  "text": "Đừng! Chạm là chết đấy!",
+  "chu": "«Đừng! <b>Chạm là chết</b> đấy!»",
+  "voice": "Quốc Tuấn",
+  "take": 5
+ },
+ {
+  "id": "y02",
+  "text": "Người đã tan biến rồi, thì chạm vào, là kéo họ về.",
+  "chu": "«Người đã <b>tan biến</b> rồi,|thì chạm vào|là <b>kéo họ về</b>.»",
+  "voice": "Thục Đoan",
+  "take": 5,
+  "temp": 1.0
+ },
+ {
+  "id": "n12",
+  "text": "Mười giây. Ba người. Bạn chỉ kịp nắm một bàn tay.",
+  "chu": "<b>Mười giây</b>.|Ba người.|Bạn chỉ kịp nắm|<b>một bàn tay</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n13",
+  "text": "Bạn lao về phía Mộc.",
+  "chu": "Bạn lao về phía <b>Mộc</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "m01",
+  "text": "Sao giờ, bạn mới tới?",
+  "chu": "«Sao giờ|bạn <b>mới tới</b>?»",
+  "voice": "Xuân Vĩnh",
+  "take": 5
+ },
+ {
+  "id": "n14",
+  "text": "Tay cậu ấy ấm. Lần này, là Mộc thật.",
+  "chu": "Tay cậu ấy <b>ấm</b>.|Lần này là Mộc <b>thật</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Nhưng Tuệ và Dì Sáu, đã đi hết mười giây.",
+  "chu": "Nhưng Tuệ và Dì Sáu|đã đi hết <b>mười giây</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "text": "Bạn thắng lá tám cơ. Đèn tắt hết.",
+  "chu": "Bạn thắng lá <b>tám cơ</b>.|Đèn <b>tắt hết</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n17",
+  "text": "Vậy mà vẫn còn một quá khứ, chưa chịu tắt.",
+  "chu": "Vậy mà vẫn còn|<b>một quá khứ</b>|chưa chịu tắt.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "text": "Nó mang khuôn mặt của bạn. Và nó đang đi, con đường bạn chưa từng đi.",
+  "chu": "Nó mang <b>khuôn mặt của bạn</b>.|Và nó đang đi|con đường bạn|<b>chưa từng đi</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "a01",
+  "text": "Đó, là ai?",
+  "chu": "«Đó là <b>ai</b>?»",
+  "voice": "Minh Quân",
+  "take": 5
+ },
+ {
+  "id": "y03",
+  "text": "Là bạn. Bạn cũng từng tan biến rồi.",
+  "chu": "«Là <b>bạn</b>.|Bạn cũng từng|<b>tan biến</b> rồi.»",
+  "voice": "Thục Đoan",
+  "take": 5,
+  "temp": 1.0
+ },
+ {
+  "id": "n19",
+  "text": "Nếu chỉ kéo được một người về, bạn sẽ chọn ai?",
+  "chu": "Nếu chỉ kéo được|<b>một người</b> về,|bạn sẽ chọn <b>ai</b>?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

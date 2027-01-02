@@ -105,8 +105,21 @@ def shot(path, name, t0, t1, fps=30, face=None, marks=None, loop=0, over=0.0, le
     back = float((s.mid[i0:i0 + int((t1 - t0) / s.dt), 2] - (s.P['LeftFoot'] + s.P['RightFoot'])[i0:i0 + int((t1 - t0) / s.dt), 2] / 2).mean() / s.leg)
     if loop: Q = ring(nz(Q), 0.8, True); H = ring(H, 0.8)
     Q = nz(Q); fm = (s.P['LeftFoot'] + s.P['RightFoot'])[:, [0, 2]] / 2 / s.leg; fm = fm[i0:i0 + int((t1 - t0) / s.dt)].mean(0) if loop else fm[i0:i0 + 10].mean(0); H = H - np.array([fm[0], 0, fm[1] + 0.045]); chest = float((s.P['LeftArm'] + s.P['RightArm'])[i0:i0 + int((t1 - t0) / s.dt), 2].mean() / 2 - s.mid[i0:i0 + int((t1 - t0) / s.dt), 2].mean()) / s.leg; Q, H = upright(Q, H, back, chest) if loop else (Q, H); Q = straight(Q) if level else Q; print(f"{name:10s} {os.path.basename(path):12s} {t1-t0:.2f}s hông trước cổ chân {back:.3f} {len(Q)} khung hông {H[:,1].min():.2f}–{H[:,1].max():.2f}"); return dict(n=name, T=(t1 - t0), L=0, loop=loop, q=Q, h=H, c=C, m=marks or [])
+def act(path, name, t0, t1, fps=60, face=None, rise=False, sm=0.10):
+    """động tác hành động chơi một lần (nhảy, lộn, trượt, giằng co): tách đường đi của người ra khỏi dáng, giữ đúng lúc chân chạm đất.
+    p: quãng đường đã đi theo từng mốc đều nhau (tính theo độ dài chân), điều khiển nhân vật đi theo đúng đường này."""
+    s = Take(path, (max(0, t0 - 0.2), t1 + 0.2)); i0 = int(min(0.2, t0) / s.dt); i1 = min(len(s.mid) - 2, i0 + int((t1 - t0) / s.dt)); d = s.mid[i1] - s.mid[i0]
+    if np.hypot(d[0], d[2]) < 0.9 or face is not None: fw = s.R['Hips'][i0:i0 + 12][..., 2].mean(0); a = -np.arctan2(fw[0], fw[2]) + np.radians(face or 0)
+    else: a = -np.arctan2(d[0], d[2])
+    s.turn(a); s.feet(); gy = np.percentile(np.minimum(s.P['LeftToeBase'][:, 1], s.P['RightToeBase'][:, 1])[i0:i1], 6); ank = np.median([s.P[k + 'Foot'][0:12, 1].min() - np.minimum(s.P[k + 'ToeBase'][0:12, 1].min(), gy) for k in ('Left', 'Right')]); base = gy + np.clip(ank, 0.03, 0.09)
+    q = pack(s.local()); h = (s.mid - np.array([0, base, 0])) / s.leg; hits = np.concatenate([s.hit['Left'], s.hit['Right']], 1); n = int(round((t1 - t0) * fps)); t = i0 + np.arange(n + 1) / fps / s.dt; t = np.clip(t, 0, len(h) - 2); root = np.stack([soft(h[:, 0], sm / s.dt), soft(h[:, 2], sm / s.dt)], 1); h = h.copy(); h[:, 0] -= root[:, 0]; h[:, 2] -= root[:, 1]; h[:, 2] -= 0.02
+    R = at(root, t); R = R - R[0]; Q = nz(at(q, t)); H = at(h, t); C = at(hits, t); up = None
+    if rise: y = soft(H[:, 1], 9); up = y - y[0]; H[:, 1] = H[:, 1] - up + 0.0; C[:] = 0
+    k = np.linspace(0, n, 25); pz = np.interp(k, np.arange(n + 1), R[:, 1]); px = np.interp(k, np.arange(n + 1), R[:, 0]); o = dict(n=name, T=(t1 - t0), L=float(R[-1, 1]), loop=0, q=Q, h=H, c=C, p=[round(float(v), 3) for v in pz], x=[round(float(v), 3) for v in px])
+    if rise: o['y'] = [round(float(v), 3) for v in np.interp(k, np.arange(n + 1), up)]
+    print(f"{name:10s} {os.path.basename(path):12s} {t1-t0:.2f}s đi {R[-1,1]*s.leg:.2f}m lệch ngang {R[-1,0]*s.leg:.2f}m hông {H[:,1].min():.2f}–{H[:,1].max():.2f} chạm đất {C[:,:2].max(1).mean():.2f}/{C[:,2:].max(1).mean():.2f}"); return o
 def write(out, clips):
     head = []; body = b''
     for c in clips:
-        n = len(c['q']); q = np.round(np.clip(c['q'], -1, 1) * 32767).astype('<i2'); h = np.round(np.clip(c['h'], -4, 4) * 8000).astype('<i2'); k = np.round(np.clip(c['c'], 0, 1) * 255).astype('u1'); head.append(dict(n=c['n'], f=n, T=round(c['T'], 4), L=round(c['L'], 4), loop=c['loop'], m=c.get('m', []), o=len(body))); body += q.tobytes() + h.tobytes() + k.tobytes(); body += b'\0' * (-len(body) % 4)
+        n = len(c['q']); q = np.round(np.clip(c['q'], -1, 1) * 32767).astype('<i2'); h = np.round(np.clip(c['h'], -4, 4) * 8000).astype('<i2'); k = np.round(np.clip(c['c'], 0, 1) * 255).astype('u1'); head.append(dict(n=c['n'], f=n, T=round(c['T'], 4), L=round(c['L'], 4), loop=c['loop'], m=c.get('m', []), o=len(body), **{k: c[k] for k in ('p', 'x', 'y') if k in c})); body += q.tobytes() + h.tobytes() + k.tobytes(); body += b'\0' * (-len(body) % 4)
     j = json.dumps(dict(b=B, c=head), separators=(',', ':')).encode(); j += b' ' * (-len(j) % 4); open(out, 'wb').write(struct.pack('<4sI', b'MOT1', len(j)) + j + body); print('ra', out, round((len(j) + len(body)) / 1024), 'KB', len(clips), 'đoạn')

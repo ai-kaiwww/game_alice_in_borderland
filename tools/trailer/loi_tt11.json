@@ -1,0 +1,214 @@
+[
+ {
+  "id": "n01",
+  "text": "Bạn bước một bước, người trong gương cũng bước theo.",
+  "chu": "Bạn bước <b>một bước</b>,|người trong gương|cũng <b>bước theo</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Nhưng chỉ cần một người hụt chân, cả hai cùng tan biến.",
+  "chu": "Nhưng chỉ cần <b>một người hụt chân</b>,|<b>cả hai</b> cùng tan biến.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Trò thứ mười một tên là, Bước Gương. Lá chín chuồn.",
+  "chu": "Trò thứ mười một tên là|<b>Bước Gương</b>.|Lá <b>chín chuồn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Cô ấy là Sương. Cô ấy từng cứu bạn, rồi bị nhốt lại, sau tấm gương này.",
+  "chu": "Cô ấy là <b>Sương</b>.|Cô ấy từng <b>cứu bạn</b>,|rồi bị <b>nhốt lại</b>|sau tấm gương này.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "text": "Muốn đưa cô ấy ra, hai người phải cùng đứng lên hai ô vàng.",
+  "chu": "Muốn đưa cô ấy ra,|hai người phải <b>cùng đứng lên</b>|<b>hai ô vàng</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n07",
+  "text": "Nghe thì dễ. Nhưng hố bên bạn, và hố bên cô ấy, nằm ở chỗ khác nhau.",
+  "chu": "Nghe thì dễ.|Nhưng hố <b>bên bạn</b>|và hố <b>bên cô ấy</b>|nằm ở <b>chỗ khác nhau</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Bên bạn là sàn đá. Bạn vừa nhấc chân.",
+  "chu": "Bên bạn là <b>sàn đá</b>.|Bạn vừa nhấc chân.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "s01",
+  "text": "Khoan! Bên tôi là hố!",
+  "chu": "«<b>Khoan!</b>|Bên tôi là <b>hố</b>!»",
+  "voice": "Mỹ Duyên",
+  "take": 5
+ },
+ {
+  "id": "n09",
+  "text": "Bạn phải nghĩ cho cả hai người, trong từng bước.",
+  "chu": "Bạn phải nghĩ cho <b>cả hai người</b>|trong <b>từng bước</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Vòng cuối. Ô vàng ở ngay trước mặt bạn. Nhưng cô ấy, lệch một ô.",
+  "chu": "<b>Vòng cuối</b>.|Ô vàng ở ngay trước mặt bạn.|Nhưng cô ấy|<b>lệch một ô</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "text": "Bạn tiến, cô ấy cũng tiến. Lúc nào cũng lệch một ô.",
+  "chu": "Bạn tiến,|cô ấy cũng tiến.|Lúc nào cũng <b>lệch một ô</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "text": "Làm sao, để chỉ một người bước? Bạn có ba giây.",
+  "chu": "Làm sao để|<b>chỉ một người bước</b>?|Bạn có <b>ba giây</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "a01",
+  "text": "Tôi biết rồi.",
+  "chu": "«Tôi <b>biết rồi</b>.»",
+  "voice": "Minh Quân",
+  "take": 5
+ },
+ {
+  "id": "n13",
+  "text": "Bạn bước thẳng vào khối kính. Bạn đứng yên. Còn cô ấy, vẫn bước.",
+  "chu": "Bạn bước thẳng vào <b>khối kính</b>.|Bạn <b>đứng yên</b>.|Còn cô ấy|<b>vẫn bước</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "text": "Hai người thẳng hàng rồi. Nhưng sàn, bắt đầu vỡ.",
+  "chu": "Hai người <b>thẳng hàng</b> rồi.|Nhưng sàn|<b>bắt đầu vỡ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Chạy đi!",
+  "chu": "<b>Chạy đi!</b>",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "text": "Hai bàn tay chạm nhau. Bạn thắng, lá chín chuồn.",
+  "chu": "<b>Hai bàn tay</b> chạm nhau.|Bạn thắng|lá <b>chín chuồn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n17",
+  "text": "Tấm gương mở ra. Nhưng nó chỉ cho, đổi chỗ.",
+  "chu": "Tấm gương <b>mở ra</b>.|Nhưng nó chỉ cho|<b>đổi chỗ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "text": "Cô ấy bước ra. Còn bạn, bước vào.",
+  "chu": "Cô ấy <b>bước ra</b>.|Còn bạn|<b>bước vào</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n19",
+  "text": "Bạn gọi. Không ai nghe thấy.",
+  "chu": "Bạn gọi.|<b>Không ai</b> nghe thấy.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n20",
+  "text": "Các bạn của bạn chạy tới. Mà khoan. Khải đang cười với ai vậy?",
+  "chu": "Các bạn của bạn chạy tới.|Mà khoan.|Khải đang cười <b>với ai</b> vậy?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n21",
+  "text": "Ngoài đó, vẫn còn một người, mang khuôn mặt của bạn.",
+  "chu": "Ngoài đó,|vẫn còn một người|mang <b>khuôn mặt của bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n22",
+  "text": "Bạn ở trong này. Vậy người ngoài kia, là ai?",
+  "chu": "Bạn ở <b>trong này</b>.|Vậy người ngoài kia|<b>là ai</b>?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

@@ -1,0 +1,294 @@
+[
+ {
+  "id": "n01",
+  "voice": "Ngọc Huyền",
+  "text": "Năm người. Giống hệt nhau.",
+  "take": 5,
+  "chu": "<b>Năm người.</b>|Giống hệt nhau.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "voice": "Ngọc Huyền",
+  "text": "Nhưng chỉ một người là thật.",
+  "take": 5,
+  "chu": "Nhưng chỉ một người|<b>là thật</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "voice": "Ngọc Huyền",
+  "text": "Bạn mở mắt ra. Cả thành phố, không còn một ai.",
+  "take": 5,
+  "chu": "Bạn mở mắt ra.|Cả thành phố|<b>không còn một ai</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "voice": "Ngọc Huyền",
+  "text": "Đồng hồ trên tay bắt đầu đếm ngược. Về không, bạn sẽ tan thành những đốm sáng.",
+  "take": 5,
+  "chu": "Đồng hồ trên tay|bắt đầu <b>đếm ngược</b>.|Về 0, bạn sẽ tan|thành <b>những đốm sáng</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "voice": "Ngọc Huyền",
+  "text": "Muốn sống qua đêm nay, bạn phải thắng một trò chơi.",
+  "take": 5,
+  "chu": "Muốn sống qua đêm nay,|bạn phải|<b>thắng một trò chơi</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "voice": "Ngọc Huyền",
+  "text": "Đêm đầu tiên, Khải xô bạn ra khỏi vòng đèn.",
+  "take": 5,
+  "chu": "Đêm đầu tiên,|Khải <b>xô bạn</b>|ra khỏi vòng đèn.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n07",
+  "voice": "Ngọc Huyền",
+  "text": "Đêm thứ hai, bạn bị buộc chung dây, với chính kẻ đó.",
+  "take": 5,
+  "chu": "Đêm thứ hai,|bạn bị <b>buộc chung dây</b>|với chính kẻ đó.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "voice": "Ngọc Huyền",
+  "text": "Người duy nhất bạn tin, là Mộc. Rồi Mộc, biến mất.",
+  "take": 5,
+  "chu": "Người duy nhất|bạn tin là <b>Mộc</b>.|Rồi Mộc|<b>biến mất</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "voice": "Ngọc Huyền",
+  "text": "Đêm nay, bạn tìm thấy Mộc.",
+  "take": 5,
+  "chu": "Đêm nay,|bạn <b>tìm thấy Mộc</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "voice": "Ngọc Huyền",
+  "text": "Nhưng không phải một. Mà là năm.",
+  "take": 5,
+  "chu": "Nhưng không phải|<b>một</b>.|Mà là <b>năm</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "voice": "Ngọc Huyền",
+  "text": "Mỗi hồi chuông, bạn phải tắt đèn một người. Tắt nhầm người thật, cả hai cùng tan biến.",
+  "take": 5,
+  "chu": "Mỗi hồi chuông,|<b>tắt đèn một người</b>.|Tắt nhầm|người thật,|<b>cả hai tan biến</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "voice": "Ngọc Huyền",
+  "text": "Nhìn cho thật kỹ. Số ba... không hề chớp mắt.",
+  "take": 5,
+  "chu": "Nhìn cho thật kỹ.|Số 3…|<b>không hề chớp mắt</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n13",
+  "voice": "Ngọc Huyền",
+  "text": "Số năm. Trời lạnh thế này, mà không có hơi thở.",
+  "take": 5,
+  "chu": "Số 5.|Trời lạnh thế này,|mà <b>không có hơi thở</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "voice": "Ngọc Huyền",
+  "text": "Còn số một... đồng hồ đang đếm lên.",
+  "take": 5,
+  "chu": "Còn số 1…|đồng hồ đang|<b>đếm lên</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "voice": "Ngọc Huyền",
+  "text": "Chỉ còn hai người. Giống nhau tới từng sợi tóc.",
+  "take": 5,
+  "chu": "Chỉ còn <b>hai người</b>.|Giống nhau tới|<b>từng sợi tóc</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "a01",
+  "voice": "Minh Quân",
+  "text": "Ở cầu phao, bạn đã nói gì với tôi?",
+  "take": 4,
+  "chu": "«Ở cầu phao,|bạn đã nói gì|với tôi?»"
+ },
+ {
+  "id": "m01",
+  "voice": "Xuân Vĩnh",
+  "text": "Tôi nói: thôi nói dối đi, đi cùng nhau. Lúc đó là chín giờ, mười bốn phút.",
+  "temp": 0.7,
+  "take": 5,
+  "chu": "«Tôi nói:|thôi nói dối đi,|đi cùng nhau.|Lúc đó là|<b>9 giờ 14 phút</b>.»"
+ },
+ {
+  "id": "m02",
+  "voice": "Xuân Vĩnh",
+  "text": "Tôi... tôi không nhớ rõ nữa. Lúc đó tôi sợ lắm.",
+  "temp": 0.95,
+  "take": 5,
+  "chu": "«Tôi… tôi|<b>không nhớ rõ nữa</b>.|Lúc đó tôi sợ lắm.»"
+ },
+ {
+  "id": "n16",
+  "voice": "Ngọc Huyền",
+  "text": "Một người nhớ tới từng phút. Một người thì quên. Là bạn, bạn tin ai?",
+  "take": 5,
+  "chu": "Một người|<b>nhớ tới từng phút</b>.|Một người <b>thì quên</b>.|Là bạn,|<b>bạn tin ai?</b>",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n17",
+  "voice": "Ngọc Huyền",
+  "text": "Bầu trời không quên điều gì. Chỉ con người mới quên.",
+  "take": 5,
+  "chu": "Bầu trời|không quên điều gì.|Chỉ <b>con người</b>|mới quên.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "m03",
+  "voice": "Xuân Vĩnh",
+  "text": "Sao bạn biết là tôi?",
+  "temp": 0.9,
+  "take": 4,
+  "chu": "«Sao bạn biết là tôi?»"
+ },
+ {
+  "id": "a02",
+  "voice": "Minh Quân",
+  "text": "Vì bạn biết sợ.",
+  "temp": 0.85,
+  "take": 4,
+  "chu": "«Vì bạn <b>biết sợ</b>.»"
+ },
+ {
+  "id": "m04",
+  "voice": "Xuân Vĩnh",
+  "text": "An... Sao đồng hồ của bạn... lại đang đếm lên?",
+  "temp": 0.95,
+  "take": 5,
+  "chu": "«An…|Sao đồng hồ|của bạn…|lại đang <b>đếm lên</b>?»"
+ },
+ {
+  "id": "n19",
+  "voice": "Ngọc Huyền",
+  "text": "Còn bạn... có chắc mình là người thật không?",
+  "take": 5,
+  "chu": "Còn bạn…|có chắc mình là|<b>người thật</b> không?",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "x01",
+  "voice": "Xuân Vĩnh",
+  "text": "An ơi, tôi đây!",
+  "temp": 0.9,
+  "take": 4,
+  "rate": 4.4,
+  "chu": "«An ơi, tôi đây!»"
+ },
+ {
+  "id": "x02",
+  "voice": "Xuân Vĩnh",
+  "text": "Là tôi mà, An!",
+  "temp": 1.0,
+  "seed": 5,
+  "take": 4,
+  "rate": 4.4,
+  "chu": "«Là tôi mà, An!»"
+ },
+ {
+  "id": "x03",
+  "voice": "Xuân Vĩnh",
+  "text": "Đừng nghe họ!",
+  "temp": 1.0,
+  "seed": 9,
+  "take": 4,
+  "rate": 4.4,
+  "chu": "«Đừng nghe họ!»"
+ },
+ {
+  "id": "n20",
+  "voice": "Ngọc Huyền",
+  "text": "Chọn sai, là hết.",
+  "take": 5,
+  "chu": "Chọn sai,|<b>là hết</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n21",
+  "voice": "Ngọc Huyền",
+  "text": "Đây là một game sinh tồn, kiểu Alice in Borderland.",
+  "take": 5,
+  "chu": "Đây là một|<b>game sinh tồn</b>|kiểu Alice in Borderland.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n22",
+  "voice": "Ngọc Huyền",
+  "text": "Mỗi trận thắng, bạn giành được một lá bài. Và phải gom cho đủ cả bộ.",
+  "take": 5,
+  "chu": "Mỗi trận thắng,|bạn giành được|<b>một lá bài</b>.|Và phải gom|<b>cho đủ cả bộ</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n23",
+  "voice": "Ngọc Huyền",
+  "text": "Chỉ một ngọn đèn được sáng tiếp. Bạn chỉ có một lần chọn.",
+  "take": 5,
+  "chu": "Chỉ <b>một ngọn đèn</b>|được sáng tiếp.|Bạn chỉ có|<b>một lần chọn</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n24",
+  "voice": "Ngọc Huyền",
+  "text": "Lá át cơ, là của bạn.",
+  "take": 5,
+  "chu": "<b>Lá át cơ</b>,|là của bạn.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "voice": "Ngọc Huyền",
+  "text": "Tưởng vậy là xong. Cho tới khi Mộc nhìn xuống tay bạn.",
+  "take": 5,
+  "chu": "Tưởng vậy là xong.|Cho tới khi Mộc|<b>nhìn xuống tay bạn</b>.",
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

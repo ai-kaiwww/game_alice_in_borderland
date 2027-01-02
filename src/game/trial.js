@@ -28,6 +28,8 @@ export class Trial {
 export class Trials {
   constructor(g, list) { this.g = g; this.list = list; this.cur = null; this.count = 0; this.done = {}; this.desks = list.map((C) => { const i = C.info, grp = new THREE.Group(); const put = (n, x, z, ry) => { const m = new THREE.Mesh(g.city.pack[n].lods[0], propMat()); m.position.set(x, g.col.ground(x, z, 2, 0.1), z); m.rotation.y = ry; m.castShadow = m.receiveShadow = true; m.layers.enable(1); grp.add(m); return m; }; put('a_desk', i.desk[0], i.desk[1], i.desk[2]); g.col.box(i.desk[0], i.desk[1], 0.9, 0.9, 0, 1.1); const card = put({ club: 'card_c', heart: 'card_h', diamond: 'card_d' }[i.suit] || 'card', i.desk[0], i.desk[1], 0); card.position.y += 1.75; card.scale.setScalar(1.7); g.scene.add(grp); return { C, i, grp, card, x: i.desk[0], z: i.desk[1] }; }); }
   get busy() { return !!this.cur; }
+  /** Hẹn làm một việc sau s giây (tính theo đồng hồ của game). */
+  later(s, fn) { (this.wait ??= []).push({ t: s, fn }); }
   /** Bàn đăng ký gần người chơi, chỉ mở khi trời tối. */
   near(p) { if (this.cur) return null; for (const d of this.desks) if (Math.hypot(d.x - p.x, d.z - p.z) < 2.3) return d; return null; }
   open(d) { return this.g.sky.night && this.done[d.i.id] !== this.g.night; }
@@ -39,7 +41,7 @@ export class Trials {
   close() { const T = this.cur; if (!T) return; T.dispose(); this.cur = null; this.g.ui.trial(null); if (T.state === 'win') this.g.save('sau trò'); }
   abort() { if (this.cur) { this.cur.dispose(); this.cur = null; this.g.ui.trial(null); } }
   update(dt) {
-    const g = this.g, P = g.player.pos; this.warnT = Math.max(0, (this.warnT || 0) - dt); const T = this.cur; if (T) { T.t += dt; T.bodies(dt); if (T.state === 'play') T.tick(dt); }
+    const g = this.g, P = g.player.pos; this.warnT = Math.max(0, (this.warnT || 0) - dt); if (this.wait?.length) this.wait = this.wait.filter((q) => (q.t -= dt) > 0 || (q.fn(), false)); const T = this.cur; if (T) { T.t += dt; T.bodies(dt); if (T.state === 'play') T.tick(dt); }
     const A = G.uArena.value; this.desks.forEach((d, k) => { const on = this.open(d) || (T && this.desk === d) ? 1 : 0; d.k = (d.k || 0) + (on - (d.k || 0)) * Math.min(1, dt * 1.5); d.card.rotation.y += dt * 0.9; d.card.visible = d.k > 0.05 && !T; if (d.C.stage) { d.stage ??= d.C.stage(this); if (!T) { d.hid = false; d.stage.glow(d.k); } else if (!d.hid) { d.hid = true; for (const m of d.stage.meshes) m.visible = false; } } if (k < 4) A[k].set(d.i.at[0], d.i.at[1], 60, T ? 0 : d.k * 1.5); }); if (T) A[0].set(T.info.at[0], T.info.at[1], 60, T.light ?? 1);
   }
 }

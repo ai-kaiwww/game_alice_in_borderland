@@ -59,7 +59,7 @@ export class Pipeline {
           float dn=exp(-max(p.y,0.)*.021)*(.55+.9*texture2D(uNoise,p.xz*.006+vec2(uTime*.0011,p.y*.01)).r); vec2 e=abs(cityUV(p.xz)-.5); float lit=smoothstep(-1.4,1.4,p.y-textureLod(uSunMap,cityUV(p.xz),0.).r); lit=max(lit,step(.49,max(e.x,e.y)));
           sl+=uSunLit*lit*ph*dn*dt*.00135;
           for(int a=0;a<4;a++){ vec4 q=uArena[a]; if(q.w<=.001||q.z<=.001) continue; vec3 l=vec3(q.x,5.,q.y)-p; sum+=vec3(1.,.90,.70)*q.w*dn*dt*.0020/(1.+dot(l,l)*.012); }
-          if(uBeam.w>0.){ vec2 l=p.xz-uBeam.xz; sum+=vec3(1.,.03,.05)*uBeam.w*dt*.05*(1.-.88*uNight)/(1.+dot(l,l)*.25); } }
+          if(uBeam.w>0.){ vec2 l=p.xz-uBeam.xz; sum+=vec3(1.,.78,.42)*uBeam.w*dt*.045*(1.-.88*uNight)/(1.+dot(l,l)*.25); } }
         sum+=sl/(1.+max(sl.r,sl.g)*.60); /* nén chỗ quá chói để trời quanh mặt trời còn màu */ gl_FragColor=vec4(max(sum,0.)*k,L); }` });
 
     // Ghép: bóng kẽ chỉ làm tối phần sáng trời, bóng tiếp xúc chỉ cắt phần nắng (tỉ lệ nắng nằm trong kênh alpha của cảnh)

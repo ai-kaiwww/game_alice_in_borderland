@@ -21,10 +21,11 @@ export const G = {
   uGreen: { value: null }, // R: độ phủ xanh, G: loại mặt đất, B: độ ẩm
   uHeight: { value: null }, // độ cao mặt đất
   uWind: { value: 1 },
-  uQ: { value: 1 }, // bù phơi sáng cho thứ tự phát sáng màu đỏ (cột sáng, Vành): giờ nào cũng ra đúng một màu
-  uBeam: { value: new THREE.Vector4(0, 0, 0, 0) }, // cột sáng đỏ của Vành: xyz + cường độ
+  uQ: { value: 1 }, // bù phơi sáng cho thứ tự phát sáng (tia sáng, Vành): giờ nào cũng ra đúng một màu
+  uBeam: { value: new THREE.Vector4(0, 0, 0, 0) }, // tia sáng của Vành: xyz + cường độ
   uArena: { value: [new THREE.Vector4(), new THREE.Vector4(), new THREE.Vector4(), new THREE.Vector4()] }, // đèn đấu trường hắt ra phố: xz, bán kính, cường độ
   uBulb: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, 0, 0, 0)) }, // bóng đèn đấu trường: xz, có dùng, độ sáng
+  uBulbY: { value: 4.7 }, // độ cao của tám bóng đèn đó (đấu trường đi lên thì đèn đi theo)
   uCity: { value: null }, // độ cao mái nhà toàn thành phố
   uSunMap: { value: null }, // độ cao mép bóng nắng
   uBounce: { value: new THREE.Color() }, // nắng dội từ tường trắng và mặt đường
@@ -42,6 +43,7 @@ uniform vec3 uSunDir, uFogA, uFogB, uFogC, uFocus, uBounce, uSunLit, uZenC, uMid
 uniform vec4 uFogP;
 uniform sampler2D uNoise, uRefl, uCity, uSunMap, uGreen, uHeight;
 uniform vec4 uBeam, uArena[4], uBulb[8], uCld;
+uniform float uBulbY;
 uniform mat4 uReflMat;
 float h11(float p){ p=fract(p*.1031); p*=p+33.33; p*=p+p; return fract(p); }
 float h21(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
@@ -66,9 +68,9 @@ vec2 citySky(vec3 p, vec3 n){
 vec3 arenaGlow(vec3 p, vec3 n){
   vec3 s=vec3(0.); for(int i=0;i<4;i++){ vec4 a=uArena[i]; if(a.w<=0.) continue; vec3 d=vec3(a.x,6.5,a.y)-p; float l=length(d); float k=max(1.-l/a.z,0.); s+=vec3(1.,.93,.78)*a.w*k*k*(.35+.65*max(dot(n,d/max(l,1e-3)),0.)); }
   // tám ngọn đèn của đấu trường chiếu thật xuống đường, cỏ và người: lõi sáng có viền mềm, thêm chút sáng loang ra ngoài
-  if(uArena[0].w>0.){ vec2 c=p.xz-uArena[0].xy; float far=smoothstep(2300.,700.,dot(c,c)); if(far>0.) for(int i=0;i<8;i++){ float w=uBulb[i].w*uBulb[i].z; if(w<.05) continue; vec3 d=vec3(uBulb[i].x-p.x,4.7-p.y,uBulb[i].y-p.z); float l=max(length(d),.5); // chân đèn bị thân đèn che bớt; người đứng trong lõi không bị cháy sáng
-    float core=smoothstep(.855,.935,d.y/l)*mix(8.,4.4,smoothstep(.3,1.2,p.y))*mix(.42,1.,smoothstep(.7,1.5,length(d.xz))); s+=vec3(1.,.88,.62)*w*far*(core+1.35/(1.+l*l*.013)*exp(-max(p.y-3.5,0.)*.06))*max(dot(n,d)/l*.85+.15,0.); } }
-  if(uBeam.w>0.){ vec3 d=vec3(uBeam.x-p.x,0.,uBeam.z-p.z); float l=length(d); s+=vec3(1.,.05,.06)*uBeam.w*(.4+.6*max(dot(n,d/max(l,1e-3)),0.))*exp(-l*.09)*3.*(1.-.62*uNight); }
+  if(uArena[0].w>0.){ vec2 c=p.xz-uArena[0].xy; float far=smoothstep(2300.,700.,dot(c,c)); if(far>0.) for(int i=0;i<8;i++){ float w=uBulb[i].w*uBulb[i].z; if(w<.05) continue; vec3 d=vec3(uBulb[i].x-p.x,uBulbY-p.y,uBulb[i].y-p.z); float l=max(length(d),.5); // chân đèn bị thân đèn che bớt; người đứng trong lõi không bị cháy sáng
+    float core=smoothstep(.855,.935,d.y/l)*mix(5.4,2.5,smoothstep(.3,1.2,p.y-uBulbY+4.7))*mix(.42,1.,smoothstep(.7,1.5,length(d.xz))); s+=vec3(1.,.88,.62)*w*far*(core+1.35/(1.+l*l*.013)*exp(-max(p.y-uBulbY+1.2,0.)*.06))*max(dot(n,d)/l*.85+.15,0.); } }
+  if(uBeam.w>0.){ vec3 d=vec3(uBeam.x-p.x,0.,uBeam.z-p.z); float l=length(d); s+=vec3(1.,.80,.48)*uBeam.w*(.4+.6*max(dot(n,d/max(l,1e-3)),0.))*exp(-l*.09)*3.*(1.-.62*uNight); }
   return s;
 }
 vec3 atmoColor(vec3 rd){

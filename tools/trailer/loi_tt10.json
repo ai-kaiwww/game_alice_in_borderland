@@ -1,0 +1,237 @@
+[
+ {
+  "id": "n01",
+  "text": "Chín người đứng trên mặt nước. Nhưng sàn đấu, đếm được mười.",
+  "chu": "<b>Chín</b> người đứng trên mặt nước.|Nhưng sàn đấu|đếm được <b>mười</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Nghĩa là bên cạnh bạn, có một người, không ai nhìn thấy.",
+  "chu": "Nghĩa là <b>bên cạnh bạn</b>|có một người|<b>không ai nhìn thấy</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Trò thứ mười tên là, Người Thứ Mười. Lá mười chuồn.",
+  "chu": "Trò thứ mười tên là|<b>Người Thứ Mười</b>.|Lá <b>mười chuồn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Luật rất đơn giản. Khi chuông đổ, tất cả phải đứng chung một vòng tròn.",
+  "chu": "Luật rất đơn giản.|Khi <b>chuông đổ</b>,|tất cả phải đứng|<b>chung một vòng tròn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "text": "Ai đứng lẻ, là tan biến. Và từ đầu tới cuối, không ai được nói.",
+  "chu": "Ai đứng lẻ là <b>tan biến</b>.|Và từ đầu tới cuối|<b>không ai được nói</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "l01",
+  "text": "Qua đây nhanh lên!",
+  "chu": "«<b>Qua đây</b> nhanh lên!»",
+  "voice": "Adam",
+  "take": 5
+ },
+ {
+  "id": "n07",
+  "text": "Người này lỡ nói, một câu.",
+  "chu": "Người này lỡ nói|<b>một câu</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Vòng một. Chỉ có một vòng màu vàng. Dễ.",
+  "chu": "<b>Vòng một</b>.|Chỉ có một vòng <b>màu vàng</b>.|Dễ.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "text": "Vòng hai. Mười vòng giống hệt nhau. Không ai dám bước trước.",
+  "chu": "<b>Vòng hai</b>.|Mười vòng <b>giống hệt nhau</b>.|Không ai dám bước trước.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Khải chọn bên trái. Mộc chọn bên phải. Cả nhóm, xé làm đôi.",
+  "chu": "Khải chọn <b>bên trái</b>.|Mộc chọn <b>bên phải</b>.|Cả nhóm <b>xé làm đôi</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "text": "Còn ba giây. Bạn không được gọi. Bạn chỉ có thể, nhìn.",
+  "chu": "Còn <b>ba giây</b>.|Bạn không được gọi.|Bạn chỉ có thể <b>nhìn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "text": "Khải hiểu. Cậu ấy chạy.",
+  "chu": "Khải <b>hiểu</b>.|Cậu ấy <b>chạy</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n13",
+  "text": "Vòng cuối. Đèn tắt hết. Không ai thấy ai nữa.",
+  "chu": "<b>Vòng cuối</b>.|Đèn <b>tắt hết</b>.|Không ai thấy ai nữa.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "text": "Giữa bóng tối, một vòng tròn tự sáng lên. Trên đó, là số một.",
+  "chu": "Giữa bóng tối,|một vòng tròn <b>tự sáng lên</b>.|Trên đó là <b>số một</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Nhưng đâu có ai, đứng ở đó.",
+  "chu": "Nhưng <b>đâu có ai</b>|đứng ở đó.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n16",
+  "text": "Bạn cúi xuống nhìn mặt nước. Và thấy cô ấy.",
+  "chu": "Bạn cúi xuống|nhìn <b>mặt nước</b>.|Và thấy <b>cô ấy</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n17",
+  "text": "Dưới nước, có một người, đang chìa tay ra, chờ bạn.",
+  "chu": "Dưới nước,|có một người đang <b>chìa tay</b> ra|<b>chờ bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "text": "Bạn bước vào. Số một, thành số hai.",
+  "chu": "Bạn <b>bước vào</b>.|Số một|thành <b>số hai</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n19",
+  "text": "Cả nhóm bước theo. Ba. Năm. Tám.",
+  "chu": "Cả nhóm bước theo.|<b>Ba</b>.|<b>Năm</b>.|<b>Tám</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n20",
+  "text": "Chuông đổ. Không ai tan biến. Bạn thắng lá mười chuồn.",
+  "chu": "Chuông đổ.|<b>Không ai</b> tan biến.|Bạn thắng lá <b>mười chuồn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "s01",
+  "text": "Cuối cùng, bạn cũng nhìn thấy tôi.",
+  "chu": "«Cuối cùng,|bạn cũng <b>nhìn thấy tôi</b>.»",
+  "voice": "Mỹ Duyên",
+  "take": 5
+ },
+ {
+  "id": "a01",
+  "text": "Cô là ai?",
+  "chu": "«<b>Cô là ai?</b>»",
+  "voice": "Minh Quân",
+  "take": 5
+ },
+ {
+  "id": "s02",
+  "text": "Đêm đó, tôi nắm tay bạn. Trễ một giây.",
+  "chu": "«Đêm đó, tôi <b>nắm tay bạn</b>.|Trễ <b>một giây</b>.»",
+  "voice": "Mỹ Duyên",
+  "take": 5
+ },
+ {
+  "id": "n21",
+  "text": "Bạn được kéo về. Còn cô ấy, kẹt lại, giữa hai thế giới.",
+  "chu": "Bạn được <b>kéo về</b>.|Còn cô ấy <b>kẹt lại</b>|giữa hai thế giới.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n22",
+  "text": "Muốn đưa cô ấy về, bạn phải đổi chỗ.",
+  "chu": "Muốn đưa cô ấy về,|bạn phải <b>đổi chỗ</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n23",
+  "text": "Nếu là bạn, bạn có dám không?",
+  "chu": "Nếu là bạn,|bạn có <b>dám không</b>?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]

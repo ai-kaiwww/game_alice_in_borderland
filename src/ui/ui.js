@@ -21,7 +21,7 @@ export class UI {
   }
   ask(t) { this.set('ask', t || '', (q) => { const e = this.$('#ask'); e.innerHTML = q ? `<kbd>E</kbd>${esc(q)}` : ''; e.classList.toggle('on', !!q); }); }
   toast(t, s = 2.6) { const e = el('div', '', esc(t)), T = this.$('#toast'); T.append(e); while (T.children.length > 3) T.firstChild.remove(); setTimeout(() => { e.classList.add('off'); setTimeout(() => e.remove(), 400); }, s * 1000); }
-  say(f, t) { if (f.body) f.body.say = Math.min(3.2, 0.5 + t.length * 0.045); const e = this.$('#say'); e.innerHTML = `<b>${esc(f.name)}</b> ${esc(t)}`; e.classList.add('on'); clearTimeout(this.sayT); this.sayT = setTimeout(() => e.classList.remove('on'), 2600); }
+  say(f, t) { f.body?.speak(t); const e = this.$('#say'); e.innerHTML = `<b>${esc(f.name)}</b> ${esc(t)}`; e.classList.add('on'); clearTimeout(this.sayT); this.sayT = setTimeout(() => e.classList.remove('on'), 2600); }
   shade(k) { const e = this.$('#shade'); e.style.transition = 'none'; e.style.opacity = k; void e.offsetWidth; e.style.transition = 'opacity 1.6s'; e.style.opacity = 0; }
   offer(t, yes, o = {}) { const e = this.$('#offer'); this.yes = yes || null; this.vow = !o.label; if (t) this.$('#say').classList.remove('on'); e.innerHTML = t ? `<p>${esc(t)}</p><span>${o.label || $t('<kbd>E</kbd> Nhận lời')}</span>` : ''; e.classList.toggle('on', !!t); }
   accept() { if (!this.yes) return false; const f = this.yes; const vow = this.vow; this.offer(null); f(); if (vow) this.toast($t('Đã hẹn. Họ sẽ nhớ bạn giữ lời hay không.')); return true; }

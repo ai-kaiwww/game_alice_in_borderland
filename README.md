@@ -11,7 +11,7 @@ Một đêm, vòng sáng gọi là **Vành** hiện trên trời và cả thành
 - Thành phố Kasumi đi lại tự do, ngày và đêm, có người sống sót biết nhớ, biết nghi, biết nói dối.
 - Vòng sinh tồn: Hạn, máu, đói, khát, sức, đèn bão, túi đồ, lưu game.
 - Hai thứ tiếng: Việt và Anh. Game chọn theo trình duyệt; đổi ở menu, trong Cài đặt, hoặc mở link kèm `?lang=en` / `?lang=vi`.
-- Ba trò chơi được trọn vẹn: **♠A «Dưới Đèn»** (khoảng 3 phút), **♣A «Chung Dây»** (tối đa 130 giây) và **♥A «Ai Là Thật»** (khoảng 2 phút). 50 trò còn lại mới có thiết kế trong [docs/GAMES.md](docs/GAMES.md), xem thứ tự làm ở [docs/PLAN.md](docs/PLAN.md).
+- Mười ba trò chơi được trọn vẹn: **♠A «Dưới Đèn»** (khoảng 3 phút), **♣A «Chung Dây»** (tối đa 130 giây), **♥A «Ai Là Thật»** (khoảng 2 phút), **♦A «Cân Nỗi Sợ»** (khoảng 3 phút), **♥3 «Ghế Trống»** (khoảng 2 phút), **♣2 «Lá Nổi»** (khoảng 1 phút), **♠8 «Chạm Bóng»** (khoảng 1 phút), **♥8 «Mười Giây Trước»** (khoảng 1 phút rưỡi), **♦10 «Thang Nói Dối»** (khoảng 2 phút), **♣10 «Người Thứ Mười»** (khoảng 1 phút rưỡi), **♣9 «Bước Gương»** (khoảng 1 phút), **♥9 «Phiếu Kín»** (khoảng 2 phút) và **♠10 «Kẻ Nhớ Hết»** (khoảng 1 phút). Cả mười ba đều là trò tự nghĩ. 40 trò còn lại mới có thiết kế trong [docs/GAMES.md](docs/GAMES.md), xem thứ tự làm ở [docs/PLAN.md](docs/PLAN.md).
 
 ## Chạy thử
 
@@ -29,7 +29,8 @@ Cần trình duyệt có WebGL2. Lần đầu mở, game tự đo máy để ch�
 | Phím | Việc |
 |---|---|
 | WASD, chuột | Đi, nhìn |
-| Shift / C | Chạy / đi khom |
+| Shift / C | Chạy / đi khom. Đang chạy mà bấm C: trượt thấp qua gầm |
+| Đang chạy + Space trước vật thấp | Chống tay nhảy qua. Rơi từ cao khi đang chạy thì tự lộn một vòng |
 | Space | Nhảy, leo |
 | E | Lục đồ, nói chuyện, vào trò |
 | F | Đèn bão |
@@ -65,7 +66,9 @@ Mở Chrome ẩn trước (`node tools/cu/tools/browser.mjs`, cổng 9333) và c
 |---|---|
 | `node tools/err.mjs` | Lỗi trên bảng điều khiển |
 | `node tools/reach.mjs [phần] [tổng số phần]` | Món đồ nào cũng tới lấy được |
-| `node tools/bot.mjs win\|lose [số ván] [bàn]` | Bot tự chơi hết trò, cả thắng lẫn thua. Bàn 0 là «Dưới Đèn», 1 là «Chung Dây», 2 là «Ai Là Thật» |
+| `node tools/bot.mjs win\|lose [số ván] [bàn]` | Bot tự chơi hết trò, cả thắng lẫn thua. Bàn 0 là «Dưới Đèn», 1 là «Chung Dây», 2 là «Ai Là Thật», 3 là «Cân Nỗi Sợ», 4 là «Ghế Trống», 5 là «Lá Nổi», 6 là «Chạm Bóng», 7 là «Mười Giây Trước», 8 là «Thang Nói Dối», 9 là «Người Thứ Mười», 10 là «Bước Gương», 11 là «Phiếu Kín», 12 là «Kẻ Nhớ Hết» |
+| `node tools/kenho.mjs <ảnh.jpg> [win\|lose] [game\|tren\|canh]` | Xem trò «Kẻ Nhớ Hết» do bot chơi, ghép thành một tấm ảnh |
+| `node tools/stunt.mjs <thư mục> [truot,vot,lon,vut,phanh,leo,giu,dam]` | Soi các pha hành động từng khung |
 | `python3 tools/dich.py` | Câu nào chưa có bản Anh, thiếu biến, hoặc quên bọc `$t` |
 | `node tools/pace.mjs [url] [mức]` | Nhịp khung hình; chạy một mình, máy rảnh |
 | `node tools/passes.mjs [mức]` · `node tools/gpu.mjs [mức]` | Phần nào của khung hình nặng |
@@ -89,7 +92,7 @@ Mở Chrome ẩn trước (`node tools/cu/tools/browser.mjs`, cổng 9333) và c
 
 **Thân người, da, quần áo, giày:** tài nguyên CC0 của [MakeHuman / MPFB2](https://static.makehumancommunity.org), nắn lại thành khuôn mặt riêng bằng `tools/bake/human`. Không chép mã nguồn GPL của MPFB.
 
-**Chuyển động** (`public/models/motion.bin`): đi, chạy, đứng, cúi nhặt lấy từ kho ghi chuyển động người thật của Đại học Carnegie Mellon, được dùng tự do, kể cả thương mại; không bán lại riêng dữ liệu. Bản BVH do Bruce Hahne (cgspeed) chuyển, tải từ [una-dinosauria/cmu-mocap](https://github.com/una-dinosauria/cmu-mocap). Lời ghi nguồn theo yêu cầu: *The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.* Bơi, leo, nhảy và ăn uống tự dựng bằng mã trong `tools/bake/motion` và `src/entities/motion.js`.
+**Chuyển động** (`public/models/motion.bin`): đi, chạy, đứng, cúi nhặt và các pha hành động (trượt, nhảy qua vật cản, lộn nhào, phanh, bật xa, leo thang, giằng co, đấm, né) lấy từ kho ghi chuyển động người thật của Đại học Carnegie Mellon, được dùng tự do, kể cả thương mại; không bán lại riêng dữ liệu. Bản BVH do Bruce Hahne (cgspeed) chuyển, tải từ [una-dinosauria/cmu-mocap](https://github.com/una-dinosauria/cmu-mocap). Lời ghi nguồn theo yêu cầu: *The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.* Bơi, leo, nhảy và ăn uống tự dựng bằng mã trong `tools/bake/motion` và `src/entities/motion.js`.
 
 **Giọng đọc trong video** (không nằm trong game): tiếng Việt là giọng có sẵn của [VieNeu-TTS v3 Turbo](https://huggingface.co/pnnbao-ump) với bộ mã hoá MOSS-Audio-Tokenizer-Nano; tiếng Anh là giọng có sẵn của [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). Tất cả theo Apache 2.0. Không nhái giọng người thật. Nhạc video phần 3 và hai bản tiếng Anh do `tools/trailer/nhac.py` sinh ra, không dùng mẫu thu nào.
 

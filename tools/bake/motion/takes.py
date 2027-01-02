@@ -1,6 +1,6 @@
 """Danh sách đoạn dùng trong game. python -I takes.py <thư mục .bvh> <ra motion.bin>"""
 import sys, os, numpy as np
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from bake import cycle, shot, write; from water import swim, tread
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from bake import cycle, shot, act, write; from water import swim, tread
 D = sys.argv[1]; f = lambda n: f'{D}/{n}.bvh'
 C = [
     # một chu kỳ hai bước, bắt đầu lúc gót trái chạm đất
@@ -11,5 +11,9 @@ C = [
     shot(f('26_09'), 'cui', 0.60, 3.40, 30, marks=[1.52]), shot(f('137_27'), 'nhat', 5.05, 7.10, 30, marks=[0.98]),
     # bơi ếch, đứng nước: dựng theo động học (đoạn ghi bơi của CMU tập trên giá đỡ, tay không duỗi hết)
     swim('boi'), tread('dung_nuoc'),
+    # hành động: nhảy co gối qua vật cản, lao người lộn nhào, chạy chui thấp, phanh gấp, bật xa, ngã trượt ngửa, leo thang
+    act(f('127_25'), 'vot', 0.22, 1.42), act(f('127_23'), 'nhao', 0.20, 1.92), act(f('127_29'), 'chui', 0.22, 1.32), act(f('127_05'), 'phanh', 0.12, 1.85), act(f('49_04'), 'vut', 1.05, 2.00), act(f('90_18'), 'nga', 0.43, 1.42, face=0), act(f('13_33'), 'leo', 1.70, 5.90, 30, face=0, rise=True),
+    # hai người giằng co: kéo đi, ghì lại; đấm; ngồi thụp né
+    act(f('18_03'), 'keo', 0.55, 4.45, 30, face=0), act(f('19_03'), 'ghi', 0.55, 4.45, 30, face=0), act(f('143_23'), 'dam', 4.66, 5.36, face=0), act(f('139_09'), 'ne', 1.75, 3.55, face=0),
 ]
 write(sys.argv[2], C)

@@ -1,30 +1,254 @@
 [
- {"id": "n01", "voice": "Thanh Bình", "text": "Năm người này giống hệt nhau.", "take": 4, "chu": "Năm người này|<b>giống hệt nhau</b>.", "nhanh": 1.1},
- {"id": "n02", "voice": "Thanh Bình", "text": "Chỉ một người là thật. Chọn sai, bạn tan biến.", "take": 4, "chu": "Chỉ một người|<b>là thật</b>.|Chọn sai,|<b>bạn tan biến</b>.", "nhanh": 1.1},
- {"id": "n03", "voice": "Thanh Bình", "text": "Bạn tỉnh dậy, và cả thành phố không còn một ai.", "take": 4, "chu": "Bạn tỉnh dậy,|và cả thành phố|<b>không còn một ai</b>.", "nhanh": 1.1},
- {"id": "n04", "voice": "Thanh Bình", "text": "Trên tay là đồng hồ đếm ngược. Về không, bầu trời sẽ xoá bạn.", "take": 4, "chu": "Trên tay là|<b>đồng hồ đếm ngược</b>.|Về 0, bầu trời|<b>sẽ xoá bạn</b>.", "nhanh": 1.1},
- {"id": "n05", "voice": "Thanh Bình", "text": "Muốn sống thêm, mỗi đêm phải thắng một trò chơi.", "take": 4, "chu": "Muốn sống thêm,|mỗi đêm phải|<b>thắng một trò chơi</b>.", "nhanh": 1.1},
- {"id": "n06", "voice": "Thanh Bình", "text": "Đêm một, bạn bị Khải xô khỏi vòng đèn.", "take": 4, "chu": "Đêm 1, bạn bị Khải|<b>xô khỏi vòng đèn</b>.", "nhanh": 1.1},
- {"id": "n07", "voice": "Thanh Bình", "text": "Đêm hai, bạn bị buộc chung dây với chính kẻ đó.", "take": 4, "chu": "Đêm 2, bạn bị|<b>buộc chung dây</b>|với chính kẻ đó.", "nhanh": 1.1},
- {"id": "n08", "voice": "Thanh Bình", "text": "Bạn sống sót, nhờ một người tên Mộc. Rồi Mộc biến mất.", "take": 4, "chu": "Bạn sống sót,|nhờ một người|<b>tên Mộc</b>.|Rồi Mộc <b>biến mất</b>.", "nhanh": 1.1},
- {"id": "n09", "voice": "Thanh Bình", "text": "Đêm nay, bạn tìm thấy Mộc.", "take": 4, "chu": "Đêm nay,|bạn <b>tìm thấy Mộc</b>.", "nhanh": 1.1},
- {"id": "n10", "voice": "Thanh Bình", "text": "Nhưng không phải một. Mà là năm.", "take": 4, "chu": "Nhưng không phải|<b>một</b>.|Mà là <b>năm</b>.", "nhanh": 1.1},
- {"id": "n11", "voice": "Thanh Bình", "text": "Mỗi hồi chuông, bạn phải tắt đèn một người. Tắt nhầm người thật, cả hai cùng biến mất.", "take": 4, "chu": "Mỗi hồi chuông,|<b>tắt đèn một người</b>.|Tắt nhầm|người thật,|<b>cả hai biến mất</b>.", "nhanh": 1.1},
- {"id": "n12", "voice": "Thanh Bình", "text": "Nhìn thật kỹ đi. Số ba... không hề chớp mắt.", "take": 4, "chu": "Nhìn thật kỹ đi.|Số 3…|<b>không hề chớp mắt</b>.", "nhanh": 1.1},
- {"id": "n13", "voice": "Thanh Bình", "text": "Số năm. Trời lạnh, mà không có hơi thở.", "take": 4, "chu": "Số 5.|Trời lạnh, mà|<b>không có hơi thở</b>.", "nhanh": 1.1},
- {"id": "n14", "voice": "Thanh Bình", "text": "Còn số một... đồng hồ đang đếm lên.", "take": 4, "chu": "Còn số 1…|đồng hồ đang|<b>đếm lên</b>.", "nhanh": 1.1},
- {"id": "n15", "voice": "Thanh Bình", "text": "Chỉ còn hai người. Giống nhau tới từng sợi tóc.", "take": 4, "chu": "Chỉ còn <b>hai người</b>.|Giống nhau tới|<b>từng sợi tóc</b>.", "nhanh": 1.1},
- {"id": "a01", "voice": "Minh Quân", "text": "Ở cầu phao, bạn đã nói gì với tôi?", "take": 4, "chu": "«Ở cầu phao,|bạn đã nói gì|với tôi?»"},
- {"id": "m01", "voice": "Xuân Vĩnh", "text": "Tôi nói: thôi nói dối đi, đi cùng nhau. Lúc đó là chín giờ, mười bốn phút.", "temp": 0.7, "take": 5, "chu": "«Tôi nói:|thôi nói dối đi,|đi cùng nhau.|Lúc đó là|<b>9 giờ 14 phút</b>.»"},
- {"id": "m02", "voice": "Xuân Vĩnh", "text": "Tôi... tôi không nhớ rõ nữa. Lúc đó tôi sợ lắm.", "temp": 0.95, "take": 5, "chu": "«Tôi… tôi|<b>không nhớ rõ nữa</b>.|Lúc đó tôi sợ lắm.»"},
- {"id": "n16", "voice": "Thanh Bình", "text": "Một người nhớ từng phút. Một người thì quên. Bạn chọn ai?", "take": 4, "chu": "Một người|<b>nhớ từng phút</b>.|Một người <b>thì quên</b>.|Bạn chọn ai?", "nhanh": 1.1},
- {"id": "n17", "voice": "Thanh Bình", "text": "Bầu trời không quên điều gì. Chỉ con người mới quên.", "take": 4, "chu": "Bầu trời|không quên điều gì.|Chỉ <b>con người</b>|mới quên.", "nhanh": 1.1},
- {"id": "m03", "voice": "Xuân Vĩnh", "text": "Sao bạn biết là tôi?", "temp": 0.9, "take": 4, "chu": "«Sao bạn biết là tôi?»"},
- {"id": "a02", "voice": "Minh Quân", "text": "Vì bạn biết sợ.", "temp": 0.85, "take": 4, "chu": "«Vì bạn <b>biết sợ</b>.»"},
- {"id": "n18", "voice": "Thanh Bình", "text": "Bạn thắng rồi. Cho tới khi Mộc nhìn xuống tay bạn.", "take": 4, "chu": "Bạn thắng rồi.|Cho tới khi Mộc|<b>nhìn xuống tay bạn</b>.", "nhanh": 1.1},
- {"id": "m04", "voice": "Xuân Vĩnh", "text": "An... Sao đồng hồ của bạn... lại đang đếm lên?", "temp": 0.95, "take": 5, "chu": "«An…|Sao đồng hồ|của bạn…|lại đang <b>đếm lên</b>?»"},
- {"id": "n19", "voice": "Thanh Bình", "text": "Còn bạn... có chắc mình là người thật không?", "take": 4, "chu": "Còn bạn…|có chắc mình là|<b>người thật</b> không?", "nhanh": 1.1},
- {"id": "x01", "voice": "Xuân Vĩnh", "text": "An ơi, tôi đây!", "temp": 0.9, "take": 4, "rate": 4.4, "chu": "«An ơi, tôi đây!»"},
- {"id": "x02", "voice": "Xuân Vĩnh", "text": "Là tôi mà, An!", "temp": 1.0, "seed": 5, "take": 4, "rate": 4.4, "chu": "«Là tôi mà, An!»"},
- {"id": "x03", "voice": "Xuân Vĩnh", "text": "Đừng nghe họ!", "temp": 1.0, "seed": 9, "take": 4, "rate": 4.4, "chu": "«Đừng nghe họ!»"}
+{
+"id": "n01",
+"voice": "Thanh Bình",
+"text": "Năm người. Giống hệt nhau.",
+"take": 5,
+"chu": "<b>Năm người.</b>|Giống hệt nhau.",
+"nhanh": 1.1
+},
+{
+"id": "n02",
+"voice": "Thanh Bình",
+"text": "Nhưng chỉ một người là thật.",
+"take": 5,
+"chu": "Nhưng chỉ một người|<b>là thật</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n03",
+"voice": "Thanh Bình",
+"text": "Bạn mở mắt ra. Cả thành phố, không còn một ai.",
+"take": 5,
+"chu": "Bạn mở mắt ra.|Cả thành phố|<b>không còn một ai</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n04",
+"voice": "Thanh Bình",
+"text": "Đồng hồ trên tay bắt đầu đếm ngược. Về không, bầu trời sẽ xoá sổ bạn.",
+"take": 5,
+"chu": "Đồng hồ trên tay|bắt đầu <b>đếm ngược</b>.|Về 0, bầu trời|sẽ <b>xoá sổ bạn</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n05",
+"voice": "Thanh Bình",
+"text": "Muốn sống qua đêm nay, bạn phải thắng một trò chơi.",
+"take": 5,
+"chu": "Muốn sống qua đêm nay,|bạn phải|<b>thắng một trò chơi</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n06",
+"voice": "Thanh Bình",
+"text": "Đêm đầu tiên, Khải xô bạn ra khỏi vòng đèn.",
+"take": 5,
+"chu": "Đêm đầu tiên,|Khải <b>xô bạn</b>|ra khỏi vòng đèn.",
+"nhanh": 1.1
+},
+{
+"id": "n07",
+"voice": "Thanh Bình",
+"text": "Đêm thứ hai, bạn bị buộc chung dây, với chính kẻ đó.",
+"take": 5,
+"chu": "Đêm thứ hai,|bạn bị <b>buộc chung dây</b>|với chính kẻ đó.",
+"nhanh": 1.1
+},
+{
+"id": "n08",
+"voice": "Thanh Bình",
+"text": "Người duy nhất bạn tin, là Mộc. Rồi Mộc, biến mất.",
+"take": 5,
+"chu": "Người duy nhất|bạn tin là <b>Mộc</b>.|Rồi Mộc|<b>biến mất</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n09",
+"voice": "Thanh Bình",
+"text": "Đêm nay, bạn tìm thấy Mộc.",
+"take": 4,
+"chu": "Đêm nay,|bạn <b>tìm thấy Mộc</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n10",
+"voice": "Thanh Bình",
+"text": "Nhưng không phải một. Mà là năm.",
+"take": 4,
+"chu": "Nhưng không phải|<b>một</b>.|Mà là <b>năm</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n11",
+"voice": "Thanh Bình",
+"text": "Mỗi hồi chuông, bạn phải tắt đèn một người. Tắt nhầm người thật, cả hai cùng tan biến.",
+"take": 5,
+"chu": "Mỗi hồi chuông,|<b>tắt đèn một người</b>.|Tắt nhầm|người thật,|<b>cả hai tan biến</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n12",
+"voice": "Thanh Bình",
+"text": "Nhìn cho thật kỹ. Số ba... không hề chớp mắt.",
+"take": 5,
+"chu": "Nhìn cho thật kỹ.|Số 3…|<b>không hề chớp mắt</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n13",
+"voice": "Thanh Bình",
+"text": "Số năm. Trời lạnh thế này, mà không có hơi thở.",
+"take": 5,
+"chu": "Số 5.|Trời lạnh thế này,|mà <b>không có hơi thở</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n14",
+"voice": "Thanh Bình",
+"text": "Còn số một... đồng hồ đang đếm lên.",
+"take": 4,
+"chu": "Còn số 1…|đồng hồ đang|<b>đếm lên</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n15",
+"voice": "Thanh Bình",
+"text": "Chỉ còn hai người. Giống nhau tới từng sợi tóc.",
+"take": 4,
+"chu": "Chỉ còn <b>hai người</b>.|Giống nhau tới|<b>từng sợi tóc</b>.",
+"nhanh": 1.1
+},
+{
+"id": "a01",
+"voice": "Minh Quân",
+"text": "Ở cầu phao, bạn đã nói gì với tôi?",
+"take": 4,
+"chu": "«Ở cầu phao,|bạn đã nói gì|với tôi?»"
+},
+{
+"id": "m01",
+"voice": "Xuân Vĩnh",
+"text": "Tôi nói: thôi nói dối đi, đi cùng nhau. Lúc đó là chín giờ, mười bốn phút.",
+"temp": 0.7,
+"take": 5,
+"chu": "«Tôi nói:|thôi nói dối đi,|đi cùng nhau.|Lúc đó là|<b>9 giờ 14 phút</b>.»"
+},
+{
+"id": "m02",
+"voice": "Xuân Vĩnh",
+"text": "Tôi... tôi không nhớ rõ nữa. Lúc đó tôi sợ lắm.",
+"temp": 0.95,
+"take": 5,
+"chu": "«Tôi… tôi|<b>không nhớ rõ nữa</b>.|Lúc đó tôi sợ lắm.»"
+},
+{
+"id": "n16",
+"voice": "Thanh Bình",
+"text": "Một người nhớ tới từng phút. Một người thì quên. Là bạn, bạn tin ai?",
+"take": 5,
+"chu": "Một người|<b>nhớ tới từng phút</b>.|Một người <b>thì quên</b>.|Là bạn,|<b>bạn tin ai?</b>",
+"nhanh": 1.1
+},
+{
+"id": "n17",
+"voice": "Thanh Bình",
+"text": "Bầu trời không quên điều gì. Chỉ con người mới quên.",
+"take": 4,
+"chu": "Bầu trời|không quên điều gì.|Chỉ <b>con người</b>|mới quên.",
+"nhanh": 1.1
+},
+{
+"id": "m03",
+"voice": "Xuân Vĩnh",
+"text": "Sao bạn biết là tôi?",
+"temp": 0.9,
+"take": 4,
+"chu": "«Sao bạn biết là tôi?»"
+},
+{
+"id": "a02",
+"voice": "Minh Quân",
+"text": "Vì bạn biết sợ.",
+"temp": 0.85,
+"take": 4,
+"chu": "«Vì bạn <b>biết sợ</b>.»"
+},
+{
+"id": "n18",
+"voice": "Thanh Bình",
+"text": "Bạn thắng rồi. Cho tới khi Mộc nhìn xuống tay bạn.",
+"take": 4,
+"chu": "Bạn thắng rồi.|Cho tới khi Mộc|<b>nhìn xuống tay bạn</b>.",
+"nhanh": 1.1
+},
+{
+"id": "m04",
+"voice": "Xuân Vĩnh",
+"text": "An... Sao đồng hồ của bạn... lại đang đếm lên?",
+"temp": 0.95,
+"take": 5,
+"chu": "«An…|Sao đồng hồ|của bạn…|lại đang <b>đếm lên</b>?»"
+},
+{
+"id": "n19",
+"voice": "Thanh Bình",
+"text": "Còn bạn... có chắc mình là người thật không?",
+"take": 4,
+"chu": "Còn bạn…|có chắc mình là|<b>người thật</b> không?",
+"nhanh": 1.1
+},
+{
+"id": "x01",
+"voice": "Xuân Vĩnh",
+"text": "An ơi, tôi đây!",
+"temp": 0.9,
+"take": 4,
+"rate": 4.4,
+"chu": "«An ơi, tôi đây!»"
+},
+{
+"id": "x02",
+"voice": "Xuân Vĩnh",
+"text": "Là tôi mà, An!",
+"temp": 1.0,
+"seed": 5,
+"take": 4,
+"rate": 4.4,
+"chu": "«Là tôi mà, An!»"
+},
+{
+"id": "x03",
+"voice": "Xuân Vĩnh",
+"text": "Đừng nghe họ!",
+"temp": 1.0,
+"seed": 9,
+"take": 4,
+"rate": 4.4,
+"chu": "«Đừng nghe họ!»"
+},
+{
+"id": "n20",
+"voice": "Thanh Bình",
+"text": "Chọn sai, là hết.",
+"take": 5,
+"chu": "Chọn sai,|<b>là hết</b>.",
+"nhanh": 1.1
+},
+{
+"id": "n21",
+"voice": "Thanh Bình",
+"text": "Đây là một game sinh tồn, kiểu Alice in Borderland.",
+"take": 5,
+"chu": "Đây là một|<b>game sinh tồn</b>|kiểu Alice in Borderland.",
+"nhanh": 1.1
+},
+{
+"id": "n22",
+"voice": "Thanh Bình",
+"text": "Mỗi trận thắng, bạn giành được một lá bài. Và phải gom cho đủ cả bộ.",
+"take": 5,
+"chu": "Mỗi trận thắng,|bạn giành được|<b>một lá bài</b>.|Và phải gom|<b>cho đủ cả bộ</b>.",
+"nhanh": 1.1
+}
 ]

@@ -1,0 +1,247 @@
+[
+ {
+  "id": "n01",
+  "text": "Kẻ săn này không cần chạy. Vì nó nhớ hết, chỗ bạn sẽ trốn.",
+  "chu": "Kẻ săn này <b>không cần chạy</b>.|Vì nó nhớ hết|<b>chỗ bạn sẽ trốn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n02",
+  "text": "Và kẻ săn đó, chính là bạn, của sau này.",
+  "chu": "Và kẻ săn đó|<b>chính là bạn</b>,|của sau này.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n03",
+  "text": "Đây là game sinh tồn. Thắng một trò, bạn được một lá bài. Thua, thì tan biến.",
+  "chu": "Đây là <b>game sinh tồn</b>.|Thắng một trò,|bạn được <b>một lá bài</b>.|Thua thì <b>tan biến</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n04",
+  "text": "Trò thứ mười ba tên là, Kẻ Nhớ Hết. Lá mười bích.",
+  "chu": "Trò thứ mười ba tên là|<b>Kẻ Nhớ Hết</b>.|Lá <b>mười bích</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n05",
+  "text": "Sáu toa tàu chắn đường. Chui gầm. Xuyên cửa. Hoặc trèo qua nóc.",
+  "chu": "<b>Sáu toa tàu</b> chắn đường.|<b>Chui gầm</b>.|<b>Xuyên cửa</b>.|Hoặc <b>trèo qua nóc</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n06",
+  "text": "Một phút. Kịp chuyến tàu cuối, thì sống. Bị chạm một cái, là hết.",
+  "chu": "<b>Một phút</b>.|Kịp <b>chuyến tàu cuối</b> thì sống.|Bị chạm một cái|là <b>hết</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n07",
+  "text": "Mới năm giây, đã mất một người.",
+  "chu": "Mới <b>năm giây</b>|đã mất <b>một người</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n08",
+  "text": "Bạn định chui gầm. Nó đứng đó rồi.",
+  "chu": "Bạn định <b>chui gầm</b>.|Nó <b>đứng đó rồi</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n09",
+  "text": "Bạn đổi qua cửa. Nó cũng đổi.",
+  "chu": "Bạn đổi qua <b>cửa</b>.|Nó <b>cũng đổi</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n10",
+  "text": "Bạn trèo lên nóc. Nó ngước nhìn, như đã biết trước.",
+  "chu": "Bạn trèo lên <b>nóc</b>.|Nó ngước nhìn|như <b>đã biết trước</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n11",
+  "text": "Vậy thì, nhảy qua đầu nó!",
+  "chu": "Vậy thì|<b>nhảy qua đầu nó!</b>",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n12",
+  "text": "Bạn đấm. Nó né, trước cả khi bạn vung tay.",
+  "chu": "Bạn <b>đấm</b>.|Nó <b>né</b>|trước cả khi bạn vung tay.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "b01",
+  "text": "Cú đó, tôi từng đấm rồi.",
+  "chu": "«Cú đó,|tôi <b>từng đấm rồi</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "nhanh": 0.96
+ },
+ {
+  "id": "n13",
+  "text": "Nó nhớ từng bước của bạn. Vậy làm sao thắng, một kẻ biết trước bạn sẽ làm gì? Bạn có ba giây.",
+  "chu": "Nó nhớ <b>từng bước</b> của bạn.|Vậy làm sao thắng|một kẻ <b>biết trước</b>|bạn sẽ làm gì?|Bạn có <b>ba giây</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n14",
+  "text": "Đáp án. Đừng tự chọn nữa.",
+  "chu": "<b>Đáp án.</b>|Đừng <b>tự chọn</b> nữa.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n15",
+  "text": "Hãy để người khác chọn. Một người, không có trong ký ức của nó.",
+  "chu": "Hãy để <b>người khác</b> chọn.|Một người|<b>không có trong ký ức</b> của nó.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "s01",
+  "text": "Nhắm mắt lại. Chạy theo tôi.",
+  "chu": "«<b>Nhắm mắt lại.</b>|Chạy theo tôi.»",
+  "voice": "Mỹ Duyên",
+  "take": 5
+ },
+ {
+  "id": "n16",
+  "text": "Sương chọn cửa giữa. Và lần đầu tiên, kẻ săn chạy sai hướng.",
+  "chu": "Sương chọn <b>cửa giữa</b>.|Và lần đầu tiên|kẻ săn <b>chạy sai hướng</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "b02",
+  "text": "Sương? Sao Sương còn ở đây?",
+  "chu": "«<b>Sương?</b>|Sao Sương <b>còn ở đây</b>?»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "nhanh": 0.96
+ },
+ {
+  "id": "n17",
+  "text": "Vì trong cuộc đời nó, Sương đã tan biến từ lâu.",
+  "chu": "Vì trong cuộc đời nó|Sương đã <b>tan biến từ lâu</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n18",
+  "text": "Còn mười giây. Toa cuối cùng.",
+  "chu": "Còn <b>mười giây</b>.|<b>Toa cuối cùng</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n19",
+  "text": "Và nó, tóm được bạn.",
+  "chu": "Và nó|<b>tóm được bạn</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "k01",
+  "text": "Chạy đi! Lần này, tôi không xô bạn nữa!",
+  "chu": "«<b>Chạy đi!</b>|Lần này|tôi <b>không xô bạn nữa</b>!»",
+  "voice": "Quốc Tuấn",
+  "take": 5
+ },
+ {
+  "id": "n20",
+  "text": "Đêm đầu tiên, chính Khải xô bạn ra khỏi ánh đèn. Còn đêm nay, Khải giữ nó lại, cho bạn chạy.",
+  "chu": "Đêm đầu tiên,|chính Khải <b>xô bạn</b>|ra khỏi ánh đèn.|Còn đêm nay,|Khải <b>giữ nó lại</b>|cho bạn chạy.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n21",
+  "text": "Bạn lên kịp chuyến tàu. Khải, thì không.",
+  "chu": "Bạn <b>lên kịp</b> chuyến tàu.|Khải thì <b>không</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "n22",
+  "text": "Lá bài thứ mười ba. Chưa lá nào, nặng như lá này.",
+  "chu": "Lá bài <b>thứ mười ba</b>.|Chưa lá nào|<b>nặng như lá này</b>.",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ },
+ {
+  "id": "b03",
+  "text": "Lạ thật. Lần của tôi, Khải đâu có quay lại.",
+  "chu": "«Lạ thật.|Lần của tôi|Khải <b>đâu có quay lại</b>.»",
+  "voice": "Minh Quân",
+  "take": 5,
+  "nhanh": 0.96
+ },
+ {
+  "id": "n23",
+  "text": "Nghĩa là, tương lai vừa đổi khác. Nếu là bạn, bạn có để Khải ở lại không?",
+  "chu": "Nghĩa là|tương lai <b>vừa đổi khác</b>.|Nếu là bạn,|bạn có <b>để Khải ở lại</b> không?",
+  "voice": "Ngọc Huyền",
+  "take": 5,
+  "nhanh": 1.11,
+  "rate": 4.5
+ }
+]
